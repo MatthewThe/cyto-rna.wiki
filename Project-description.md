@@ -12,12 +12,12 @@ To find out if and how RNA expression in the cell nucleus differs from the RNA e
 The data consists of Illumina HiSeq2000 single end sequence reads of length 100 bases. In total there are 24 samples from 3 human cell lines (U2OS, A431, U251); 12 samples from the cytoplasm (4 from each cell line) and 12 samples from total RNA (4 from each cell line). Data are available here: /proj/g2015009/cytoplasm/
 
 ### BRIEF PROJECT OUTLINE:
-1. Quality trimming and sequence quality check
-2. Map trimmed data to reference genome
-3. Postmap filtering and quality metrics
-4. Expression quantification
-5. Differential expression analysis
-6. Visualization and interpretation of results
+1. Quality trimming and sequence quality check (deadline 27 Feb)
+2. Map trimmed data to reference genome (deadline 27 Feb)
+3. Postmap filtering and quality metrics (deadline 4 Mar)
+4. Expression quantification (deadline 4 Mar)
+5. Differential expression analysis (deadline 9 Mar)
+6. Visualization and interpretation of results (deadline 13 Mar)
 
 ### REFERENCES:
 
