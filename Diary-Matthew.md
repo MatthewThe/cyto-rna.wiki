@@ -29,6 +29,16 @@
   * PASS (alignment pipeline)
   * GSTRUCT (alignment pipeline)
   * BAGET (alignment pipeline)
+* A study from about the same time [_Hatem et al. 2013_](http://www.biomedcentral.com/1471-2105/14/184) benchmarks 9 aligners (though the focus seems to be on unspliced aligning, so might be uninteresting):
+  * Bowtie
+  * Bowtie2
+  * BWA
+  * SOAP2
+  * MAQ
+  * RMAP
+  * GSNAP
+  * Novoalign
+  * mrsFAST (mrFAST)
 
 ### 20 Feb 2015
 * First meeting to coordinate the project:
