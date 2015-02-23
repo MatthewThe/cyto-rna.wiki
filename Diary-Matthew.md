@@ -39,6 +39,25 @@
   * GSNAP
   * Novoalign
   * mrsFAST (mrFAST)
+* Combining these three papers, the following candidates remain (in alphabetical order):
+  * BAGET (alignment pipeline)
+  * BWA
+  * GEM (alignment pipeline)
+  * GSNAP
+  * GSTRUCT (alignment pipeline)
+  * MapSplice
+  * MAQ
+  * mrsFAST (mrFAST)
+  * Novoalign
+  * PALMapper
+  * PASS (alignment pipeline)
+  * QPALMA
+  * ReadsMap
+  * RMAP
+  * SpliceMap
+  * STAR
+  * SOAP2
+  * TopHat (with Bowtie or Bowtie2)
 
 ### 20 Feb 2015
 * First meeting to coordinate the project:
