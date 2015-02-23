@@ -60,6 +60,7 @@
   * SOAP2
   * TopHat (with Bowtie or Bowtie2)
 * A general tutorial for RNA-seq and DE analysis: https://www.bits.vib.be/index.php/training/112-bits/training/upcoming-trainings/202-rna-seq-analysis
+
 ### 20 Feb 2015
 * First meeting to coordinate the project:
   * Set preliminary deadlines for the project steps (see Project Description)
