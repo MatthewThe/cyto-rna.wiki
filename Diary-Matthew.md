@@ -18,6 +18,17 @@
   * TopHat
   * GSNAP
   * QPALMA
+* A newer study [_Engström et al. 2013_](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2722.html) gives a few more alternatives:
+  * GSNAP
+  * MapSplice
+  * PALMapper
+  * ReadsMap
+  * STAR
+  * TopHat
+  * GEM (alignment pipeline)
+  * PASS (alignment pipeline)
+  * GSTRUCT (alignment pipeline)
+  * BAGET (alignment pipeline)
 
 ### 20 Feb 2015
 * First meeting to coordinate the project:
