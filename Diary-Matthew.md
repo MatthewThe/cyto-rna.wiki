@@ -1,5 +1,14 @@
-### 20 Feb 2015
+### 23 Feb 2015
+* Reading _Werne Solnestam et al. 2012_ about the DE between cytoplasmic and total-RNA:
+  * 6-18% of the genes were DE
+  * Postulated that DE is a result of nuclear retention and cytoplasmic degradation.
+  * Their pipeline consisted of: 
+    1. TopHat (v1.1.4 with human reference genome h19)
+    2. Samtools (v0.1.8 with parameters `-solexa1.3-quals -p 8 pGTF Homo_sapiens.GRCh37.59.gtf`)
+    3. HTSeq (v0.4.6 with parameters -m intersection-strict -s no -t exon)
+    4. DESeq
 
+### 20 Feb 2015
 * First meeting to coordinate the project:
   * Set preliminary deadlines for the project steps (see Project Description)
   * On Wednesday (25 Feb) we will present our findings on packages for quality trimming of reads and mapping reads. This includes references to papers comparing different packages and assessing the specific needs of our data set. 
