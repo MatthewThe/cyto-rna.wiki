@@ -1,6 +1,7 @@
 ### 23 Feb 2015
 * Reading _Werne Solnestam et al. 2012_ about the DE between cytoplasmic and total-RNA:
   * 6-18% of the genes were DE (15000 genes, 400-1400 DE)
+  * They used a p-value threshold of 0.001 for DE (why not FDR/q-values?)
   * Postulated that DE is a result of nuclear retention and cytoplasmic degradation.
   * Their pipeline consisted of: 
     1. TopHat (v1.1.4 with human reference genome h19)
