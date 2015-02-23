@@ -12,6 +12,7 @@
 * Reading _Akan et al. 2012_  about the data sets we were provided:
   * Same cell lines as in _Werne Solnestam et al. 2012_. Might be the same experiment as well since both papers are from the same group.
   * Used TopHat (v?? with parameters `-g 5` or `-g 20`)
+* A presentation for quality trimming and sequence quality check: http://www.slideshare.net/mikaelhuss/all-bio-rnaseqqc
 * From the [table](http://www.nature.com/nmeth/journal/v8/n6/fig_tab/nmeth.1613_T1.html) from the (possibly outdated) paper _Garber et al. 2011_ the following candidates are mentioned for read mapping:
   * MapSplice
   * SpliceMap
