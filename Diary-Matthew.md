@@ -1,6 +1,7 @@
 ### 23 Feb 2015
 * Reading _Werne Solnestam et al. 2012_ about the DE between cytoplasmic and total-RNA:
   * 6-18% of the genes were DE (15000 genes, 400-1400 DE)
+  * 908M reads (median of 40M reads per sample)
   * They used a p-value threshold of 0.001 for DE (why not FDR/q-values?)
   * Postulated that DE is a result of nuclear retention and cytoplasmic degradation.
   * Their pipeline consisted of: 
@@ -9,7 +10,8 @@
     3. HTSeq (v0.4.6 with parameters -m intersection-strict -s no -t exon)
     4. DESeq
 * Reading _Akan et al. 2012_  about the data sets we were provided:
-  * Exact same data as in _Werne Solnestam et al. 2012_
+  * Same cell lines as in _Werne Solnestam et al. 2012_, but seems to be a different experiment (can be checked by counting the number of reads).
+  * Used TopHat (v?? with parameters `-g 5` or `-g 20`)
 
 ### 20 Feb 2015
 * First meeting to coordinate the project:
