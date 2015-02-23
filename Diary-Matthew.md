@@ -10,7 +10,7 @@
     3. HTSeq (v0.4.6 with parameters -m intersection-strict -s no -t exon)
     4. DESeq
 * Reading _Akan et al. 2012_  about the data sets we were provided:
-  * Same cell lines as in _Werne Solnestam et al. 2012_, but seems to be a different experiment (can be checked by counting the number of reads).
+  * Same cell lines as in _Werne Solnestam et al. 2012_. Might be the same experiment as well since both papers are from the same group.
   * Used TopHat (v?? with parameters `-g 5` or `-g 20`)
 
 ### 20 Feb 2015
