@@ -1,8 +1,9 @@
 ### 24 Feb 2015
-* Examining [_Engström et al. 2013_]:
+* Examining [_Engström et al. 2013_](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2722.html):
   * Note: this study uses paired end reads, whereas we have single ended reads.
   * 76 bp, paired end, 1.3B reads for human 100M reads for mouse
   * Conclusion: GSNAP, GSTRUCT, MapSplice and STAR compare favorably in most metrics; GSNAP and GSTRUCT are slow (180x slower than STAR); MapSplice is conservative; many false positive exon junctions, but easily filtered by setting a cutoff for the junction count (2 already works).
+  * They also refer to an earlier benchmark study [_Grant et al. 2011_](http://bioinformatics.oxfordjournals.org/content/27/18/2518.full) having largely similar outcome.
 
 ### 23 Feb 2015
 * Reading _Werne Solnestam et al. 2012_ about the DE between cytoplasmic and total-RNA:
