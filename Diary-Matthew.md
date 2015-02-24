@@ -4,7 +4,7 @@
   * Note: this study uses paired end reads, whereas we have single ended reads. Also the coverage is a factor 30 higher (40M vs 1.3B)
   * Conclusion: GSNAP, GSTRUCT, MapSplice and STAR compare favorably in most metrics; GSNAP and GSTRUCT are slow (180x slower than STAR); MapSplice is conservative; many false positive exon junctions, but easily filtered by setting a cutoff for the junction count (2 already works).
   * They also refer to an earlier benchmark study [_Grant et al. 2011_](http://bioinformatics.oxfordjournals.org/content/27/18/2518.full) having largely similar outcome.
-* [STAR](http://bioinformatics.oxfordjournals.org/content/29/1/15.short) seems to be the big favourite. They claim an alignment speed of 550M paired end reads per hour on a 12-core server. Also it seems to be the only one installed on Uppmax besides TopHat/Bowtie.
+* [STAR](http://bioinformatics.oxfordjournals.org/content/29/1/15.short) seems to be the big favourite. They claim an alignment speed of 550M paired end reads per hour on a 12-core server. Also it seems to be the only one installed on [Uppmax](http://www.uppmax.uu.se/installed-software) besides TopHat/Bowtie.
 
 ### 23 Feb 2015
 * Reading _Werne Solnestam et al. 2012_ about the DE between cytoplasmic and total-RNA:
