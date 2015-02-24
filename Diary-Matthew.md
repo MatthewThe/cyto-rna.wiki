@@ -1,3 +1,7 @@
+### 24 Feb 2015
+* Examining [_Engström et al. 2013_]:
+  * Note: this study uses paired end reads, whereas we have single ended reads.
+
 ### 23 Feb 2015
 * Reading _Werne Solnestam et al. 2012_ about the DE between cytoplasmic and total-RNA:
   * 6-18% of the genes were DE (15000 genes, 400-1400 DE)
