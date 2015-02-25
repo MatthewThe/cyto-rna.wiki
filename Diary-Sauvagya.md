@@ -1,4 +1,4 @@
-**# February 24, 2015**
+**February 24, 2015**
 
 
 -Started reading Akan et al. (2013) paper.
@@ -11,7 +11,7 @@
 
 -The filtering depending on the z-value and p-value seemed to be interesting. 
 
-- Got the reference of  Engström et al. 2013 paper from Matthew’s journal yesterday. Will check it out in a while.
+-Got the reference of  Engström et al. 2013 paper from Matthew’s journal yesterday. Will check it out in a while.
 
 -Started reading the  Engström et al. 2013 paper.
 
@@ -49,7 +49,7 @@
 
 
 
-**# February 22, 2015**
+**February 22, 2015**
 
 
 
@@ -57,7 +57,7 @@
 
 -They have got a total of 908M reads amongst 15000 detected genes which indicates a median of 40M reads/sample.
 
-- 400 to 1400 were detected in different amounts in the cytoplasmic and total RNA fractions.
+-400 to 1400 were detected in different amounts in the cytoplasmic and total RNA fractions.
 
 -They have used four tools for their sequence mapping and analysis:
 
@@ -69,11 +69,11 @@
 
 •	HTSeq
 
--  Akan et al.(2013) had taken up same kind of approach to deal with the data set they had. It will be interesting to go through their findings for our work.
+-Akan et al.(2013) had taken up same kind of approach to deal with the data set they had. It will be interesting to go through their findings for our work.
 
 
 
-**# February 21st, 2015**
+**February 21st, 2015**
 
 
 
@@ -84,7 +84,7 @@
 
 -We need to use spliced aligners for mapping the reads.
 
-- From the Garber et al. paper, the prospective tools summed up are as follows:
+-From the Garber et al. paper, the prospective tools summed up are as follows:
 
 •	MapSplice –Exon-first
 
@@ -98,9 +98,9 @@
 
 - There had been some updates and advancements over them as the paper is 3 years old.
  
--  Pros: Aligning reads to a reference genome. Allows for the identification of novel splice junctions.
+- Pros: Aligning reads to a reference genome. Allows for the identification of novel splice junctions.
 
-- Hatem et al.(2013) has presented a promising list of 9 different tools which they have used for their benchmarking test using synthetic data and real RNA-Seq data.
+-Hatem et al.(2013) has presented a promising list of 9 different tools which they have used for their benchmarking test using synthetic data and real RNA-Seq data.
 
 - The tools they have used for benchmarking were as follows:
 
@@ -131,7 +131,7 @@
 
 
 
-**# #February 20th, 2015**
+**February 20th, 2015**
 
 We have got assigned to the project work yesterday; 02/19/2015.
 
