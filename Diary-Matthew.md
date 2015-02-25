@@ -6,6 +6,7 @@
   * Next meeting 27 Feb 13.00 at the KTH library.
 * Uppmax will be down 4 and 5 March, so we will have to plan around that.
 * A manual for STAR is available on [GitHub](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf?raw=true)
+* The most up to date human genome is GRCh38 from 2013 (=h38, the version used in _Werne Solnestam et al. 2012_ was h19 from 2009). The annotation can be taken from either GENCODE or ENSEMBL.
 
 ### 24 Feb 2015
 * Examining [_Engström et al. 2013_](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2722.html):
