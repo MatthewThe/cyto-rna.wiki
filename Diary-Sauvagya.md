@@ -1,8 +1,12 @@
 **# February 24, 2015**
 
+
 -Started reading Akan et al. (2013) paper.
+
 -They have used three human cancer cell line data (A431, U251MG and U2OS).
--The data supplied about using the mapping tools are not sufficient in my opinion. 
+
+-The data supplied about using the mapping tools are not sufficient in my opinion.
+ 
 -TopHat has been used in their experiment.
 -The filtering depending on the z-value and p-value seemed to be interesting. 
 - Got the reference of  Engström et al. 2013 paper from Matthew’s journal yesterday. Will check it out in a while.
