@@ -8,6 +8,7 @@
 * A manual for STAR is available on [GitHub](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf?raw=true)
 * The most up to date human genome is GRCh38 from 2013 (=h38, the version used in _Werne Solnestam et al. 2012_ was h19 from 2009). The annotation can be taken from either GENCODE or ENSEMBL, though apparently they are the same?: http://www.ensembl.org/Help/Faq?id=303.
 * The [STAR index with GENCODE21 with GRCh38](http://labshare.cshl.edu/shares/gingeraslab/www-data/dobin/STAR/STARgenomes/GENCODE/GRCh38_Gencode21/) has an overhang of [100](http://labshare.cshl.edu/shares/gingeraslab/www-data/dobin/STAR/STARgenomes/GENCODE/GRCh38_Gencode21/Log.out). There seems to be little reason to generate our own index, since this index has all the features we need.
+* STAR needs at least 30GB of RAM, but this should be fine on Milou where the normal nodes have 128GB of RAM: http://www.uppmax.uu.se/the-milou-cluster
 
 ### 24 Feb 2015
 * Examining [_Engström et al. 2013_](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2722.html):
