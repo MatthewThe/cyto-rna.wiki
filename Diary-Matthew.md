@@ -1,10 +1,11 @@
 ### 25 Feb 2015
 * Video conference meeting:
   * FastQC is the method of choice to identify possible problems with the reads. Sauvagya will do this.
-  * We will try out STAR as a mapper because of its speed and keep TopHat as a backup if this fails. Matthew will do this, in parallel with the FastQC analysis. If FastQC points out that there are some problems with the reads we will at least have the pipeline to execute STAR fast.
+  * We will try out [STAR](https://code.google.com/p/rna-star/) as a mapper because of its speed and keep TopHat as a backup if this fails. Matthew will do this, in parallel with the FastQC analysis. If FastQC points out that there are some problems with the reads we will at least have the pipeline to execute STAR fast.
   * Matilda will look for more papers regarding STAR and in particular post-map filtering and QC.
   * Next meeting 27 Feb 13.00 at the KTH library.
 * Uppmax will be down 4 and 5 March, so we will have to plan around that.
+* A manual for STAR is available on [GitHub](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf?raw=true)
 
 ### 24 Feb 2015
 * Examining [_Engström et al. 2013_](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2722.html):
