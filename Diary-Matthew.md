@@ -1,3 +1,6 @@
+### 26 Feb 2015
+* According to [this page](https://www.biostars.org/p/91020/) the runtime of STAR is 4 mins for 60M reads.
+
 ### 25 Feb 2015
 * Video conference meeting:
   * FastQC is the method of choice to identify possible problems with the reads. Sauvagya will do this.
