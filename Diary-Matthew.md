@@ -3,6 +3,7 @@
 * According to [this page](https://www.biostars.org/p/91020/) the runtime of STAR is 4 mins for 60M reads.
 * Trying to run for first time gives an error: `ERROR_00201: EXITING because of FATAL ERROR in input reads: unknown file format: the read ID should start with @ or >`. Used `gzip -c` as uncompression command, changed to `zcat` and works now.
 * First results for first U2OS total set: 86% maps uniquely, 5% maps to multiple loci and 9% is unmapped (too short). The aligned output is 10GB, so we will need 240GB of space, which even exceeds the `glob` partition (since there is 30GB in use for the genome index). Seems to take about 10 minutes.
+* Outputting as sorted BAM files (binary equivalent of SAM) takes only 3 GB, and we can always convert back to sam with samtools (https://www.biostars.org/p/1701/).
 
 ### 25 Feb 2015
 * Video conference meeting:
