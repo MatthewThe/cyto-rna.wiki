@@ -2,7 +2,7 @@
 * Downloaded the [STAR index with GENCODE21 with GRCh38](http://labshare.cshl.edu/shares/gingeraslab/www-data/dobin/STAR/STARgenomes/GENCODE/GRCh38_Gencode21/) to `/glob/matth/GRCh38_Gencode21/`
 * According to [this page](https://www.biostars.org/p/91020/) the runtime of STAR is 4 mins for 60M reads.
 * Trying to run for first time gives an error: `ERROR_00201: EXITING because of FATAL ERROR in input reads: unknown file format: the read ID should start with @ or >`. Used `gzip -c` as uncompression command, changed to `zcat` and works now.
-* First results for first U2OS total set: 86% maps uniquely, 5% maps to multiple loci and 9% is unmapped (too short)
+* First results for first U2OS total set: 86% maps uniquely, 5% maps to multiple loci and 9% is unmapped (too short). The aligned output is 10GB, so we will need 240GB of space, which even exceeds the `glob` partition (since there is 30GB in use for the genome index).
 
 ### 25 Feb 2015
 * Video conference meeting:
