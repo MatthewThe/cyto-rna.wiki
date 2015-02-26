@@ -1,6 +1,6 @@
 ### 26 Feb 2015
 * According to [this page](https://www.biostars.org/p/91020/) the runtime of STAR is 4 mins for 60M reads.
-
+* Trying to run for first time gives an error: `ERROR_00201: EXITING because of FATAL ERROR in input reads: unknown file format: the read ID should start with @ or >`
 ### 25 Feb 2015
 * Video conference meeting:
   * FastQC is the method of choice to identify possible problems with the reads. Sauvagya will do this.
