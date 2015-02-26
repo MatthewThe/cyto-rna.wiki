@@ -5,6 +5,7 @@
 * First results for first U2OS total set: 86% maps uniquely, 5% maps to multiple loci and 9% is unmapped (too short). The aligned output is 10GB, so we will need 240GB of space, which even exceeds the `glob` partition (since there is 30GB in use for the genome index). Processing a single file takes about 12 minutes.
 * Outputting as sorted BAM files (binary equivalent of SAM) takes only 3 GB, and we can always convert back to sam with samtools (https://www.biostars.org/p/1701/).
 * Generated mappings for all 24 files.
+* Had some issues pushing to git, solved it by executing `git remote set-url origin https://MatthewThe@github.com/MatthewThe/cyto-rna.git` in the git folder (also see [here](http://stackoverflow.com/questions/7438313/pushing-to-git-returning-error-code-403-fatal-http-request-failed)
 
 ### 25 Feb 2015
 * Video conference meeting:
