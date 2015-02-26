@@ -1,4 +1,5 @@
 ### 26 Feb 2015
+* Downloaded the [STAR index with GENCODE21 with GRCh38](http://labshare.cshl.edu/shares/gingeraslab/www-data/dobin/STAR/STARgenomes/GENCODE/GRCh38_Gencode21/) to `/glob/matth/GRCh38_Gencode21/`
 * According to [this page](https://www.biostars.org/p/91020/) the runtime of STAR is 4 mins for 60M reads.
 * Trying to run for first time gives an error: `ERROR_00201: EXITING because of FATAL ERROR in input reads: unknown file format: the read ID should start with @ or >`. Used `gzip -c` as uncompression command, trying out `zcat` now.
 
