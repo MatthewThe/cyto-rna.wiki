@@ -1,3 +1,10 @@
+### 27 Feb 2015
+* Meeting at KTH:
+  * Sauvagya still has troubles accessing UPPMAX, he has sent an email to support but no response yet.
+  * Matilda has selected HTseq as the tool we should use for read counting and quality control, she will try to execute this after Sunday.
+  * I will take a look at different available tools for differential expression (DEseq seems to be the top candidate for now)
+* Copied the STAR results to /proj/g2015009/nobackup/cyto-rna/data/STAR so everyone can access it.
+
 ### 26 Feb 2015
 * Downloaded the [STAR index with GENCODE21 with GRCh38](http://labshare.cshl.edu/shares/gingeraslab/www-data/dobin/STAR/STARgenomes/GENCODE/GRCh38_Gencode21/) to `/glob/matth/GRCh38_Gencode21/`
 * According to [this page](https://www.biostars.org/p/91020/) the runtime of STAR is 4 mins for 60M reads.
