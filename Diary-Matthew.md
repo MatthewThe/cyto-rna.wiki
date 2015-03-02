@@ -12,6 +12,7 @@
   * PoissonSeq
   * baySeq
   * limma
+* PoissonSeq runs in a few seconds, whereas edgeR and DESeq take several minutes and Cuffdiff and BayesSeq take several hours to complete (12 dual-core 100GB RAM server).
 
 ### 27 Feb 2015
 * Meeting at KTH:
