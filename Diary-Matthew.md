@@ -5,6 +5,13 @@
   * EdgeR
   * DESeq
   * Myrna (cloud based permutation method)
+* [_Rapaport et al. (2013)_](http://www.biomedcentral.com/content/pdf/gb-2013-14-9-r95.pdf) seems to be a good benchmark for the different DE packages. The packages tested there are:
+  * Cuffdiff
+  * edgeR
+  * DESeq
+  * PoissonSeq
+  * baySeq
+  * limma
 
 ### 27 Feb 2015
 * Meeting at KTH:
