@@ -1,3 +1,11 @@
+### 2 Mar 2015
+* From the [table](http://www.nature.com/nmeth/journal/v8/n6/fig_tab/nmeth.1613_T1.html) from the (possibly outdated) paper _Garber et al. 2011_ the following candidates are mentioned for differential expression:
+  * Cuffdiff (uses isoform levels, e.g. from cufflinks)
+  * DegSeq (uses normal distribution)
+  * EdgeR
+  * DESeq
+  * Myrna (cloud based permutation method)
+
 ### 27 Feb 2015
 * Meeting at KTH:
   * Sauvagya still has troubles accessing UPPMAX, he has sent an email to support but no response yet.
