@@ -1,3 +1,10 @@
+### 3 Mar 2015
+* Meeting after the presentation:
+  * Matilda will try to run HTSeq today (hopefully Uppmax won't be too busy because of the downtime tomorrow)
+  * Sauvagya will write a summary of FastQC on his diary
+  * I will look at the trimming done by STAR and investigate more on DE packages.
+  * We will have a skype/hangout meeting on Friday, if we run into a lot of trouble we can meet in person as well.
+
 ### 2 Mar 2015
 * From the [table](http://www.nature.com/nmeth/journal/v8/n6/fig_tab/nmeth.1613_T1.html) from the (possibly outdated) paper _Garber et al. 2011_ the following candidates are mentioned for differential expression:
   * Cuffdiff (uses isoform levels, e.g. from cufflinks)
@@ -13,6 +20,7 @@
   * baySeq
   * limma
 * PoissonSeq runs in a few seconds, whereas edgeR and DESeq take several minutes and Cuffdiff and BayesSeq take several hours to complete (12 dual-core 100GB RAM server).
+* Made presentation for tomorrow, basically presenting the project outline and the 2.5 step we executed so far.
 
 ### 27 Feb 2015
 * Meeting at KTH:
