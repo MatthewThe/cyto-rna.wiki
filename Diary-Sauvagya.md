@@ -1,3 +1,29 @@
+
+**March 5,2015**
+
+-Started studying the Garber et al.(2011) paper and I can see Matthew has suggested another paper. I will go through it if I get any time tomorrow.
+
+-We are supposed have a video/voice conference tomorrow, where our main agenda would be to expedite the HTSeq process and confirm our tool for differential expression. 
+
+**March 4,2015**
+
+-Unfortunately Matilda could not perform HTSeq last night.
+
+-As Uppmax is down now, we have to wait for the results till March 6th, when it's supposed to be up again.
+
+
+
+**March 3,2015**
+
+-Attended the seminar today, got to know about the progress about the other projects and the people's experience during the process.
+
+-Our progress seems to be satisfactory as we have been successful to fulfill our target deadlines so far.
+
+-Next task is going to be HTSeq performed by Matilda on the STAR data, preferably by tonight.
+
+- UPPMAX will be down for maintenance purpose on March 4th and 5th,2015.  
+
+
 **March 2,2015**
 
 -Started doing FastQC on UPPMAX. I am using the fasqc 0.11.2 Version of it as it is the latest release and they have 
@@ -106,6 +132,8 @@ This module never raises an error or warning.
 -This module will issue a warning if any tile shows a mean Phred score more than 2 less than the mean for that base across all tiles.
 
 -This module will issue a warning if any tile shows a mean Phred score more than 5 less than the mean for that base across all tiles.
+
+-I've put all the FastQC out put data in the directory  /proj/g2015009/webexport/ (.html+.zip) so everyone can access the results.
 
 **March 1,2015**
 
