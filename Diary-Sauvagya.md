@@ -21,7 +21,7 @@
 
 -Next task is going to be HTSeq performed by Matilda on the STAR data, preferably by tonight.
 
-- UPPMAX will be down for maintenance purpose on March 4th and 5th,2015.  
+-UPPMAX will be down for maintenance purpose on March 4th and 5th,2015.  
 
 
 **March 2,2015**
