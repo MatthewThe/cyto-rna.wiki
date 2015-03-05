@@ -30,13 +30,82 @@ This module never raises an error or warning.
 
 -This module will raise a failure if the lower quartile for any base is less than 5 or if the median for any base is less than 20.
 
--Per Sequence Quality Scores****
+-**Per Sequence Quality Scores**
 
 ![](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/per_sequence_quality.png)
 
+-A warning is raised if the most frequently observed mean quality is below 27 - this equates to a 0.2% error rate.
+
+-An error is raised if the most frequently observed mean quality is below 20 - this equates to a 1% error rate.
+
+-**Per Base Sequence Content**
+
+-![](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/per_base_sequence_content.png)
+
+-This module issues a warning if the difference between A and T, or G and C is greater than 10% in any position.
+
+-This module will fail if the difference between A and T, or G and C is greater than 20% in any position.
 
 
+-**Per Sequence GC Content**
 
+![](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/per_sequence_gc_content.png)
+
+-A warning is raised if the sum of the deviations from the normal distribution represents more than 15% of the reads.
+
+-This module will indicate a failure if the sum of the deviations from the normal distribution represents more than 30% of the reads.
+
+-**Per Base N Content**
+
+![](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/per_base_n_content.png)
+
+-This module raises a warning if any position shows an N content of >5%..
+
+-This module will raise an error if any position shows an N content of >20%.
+
+-**Sequence Length Distribution**
+
+![](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/sequence_length_distribution.png)
+
+-This module will raise a warning if all sequences are not the same length.
+
+-This module will raise an error if any of the sequences have zero length.
+
+-**Duplicate Sequences**
+
+![](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/duplication_levels.png)
+
+-This module will issue a warning if non-unique sequences make up more than 20% of the total.
+
+-This module will issue a error if non-unique sequences make up more than 50% of the total.
+
+-**Overrepresented Sequences**
+
+-This module will issue a warning if any sequence is found to represent more than 0.1% of the total.
+
+-This module will issue an error if any sequence is found to represent more than 1% of the total.
+
+-**Adapter Content**
+
+-This module will issue a warning if any sequence is present in more than 5% of all reads.
+
+-This module will issue a warning if any sequence is present in more than 10% of all reads.
+
+-**Kmer Content**
+
+![](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/kmer_profiles.png)
+
+-This module will issue a warning if any k-mer is imbalanced with a binomial p-value <0.01.
+
+-This module will issue a warning if any k-mer is imbalanced with a binomial p-value < 10^-5.
+
+-**Per Tile Sequence Quality**
+
+![](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/per_tile_quality.png)
+
+-This module will issue a warning if any tile shows a mean Phred score more than 2 less than the mean for that base across all tiles.
+
+-This module will issue a warning if any tile shows a mean Phred score more than 5 less than the mean for that base across all tiles.
 
 **March 1,2015**
 
