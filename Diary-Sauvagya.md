@@ -12,6 +12,29 @@
 
 * Fixed a bug in the --extract option
 
+-The fastqc command run was successful on the first go as I didn't get any major error message.
+
+-I had to access the raw_data from /proj/g2015009/cytoplasm/ as I have got 32 GB of memory space on my home directory.So, I could not store the raw data on my own directory.
+
+-The results for FastQC run on our data has drawn my attention on some quality check features. It is better to list down the assessment parameters for further reference.
+
+-**Basic Statistics**
+
+This module never raises an error or warning.
+
+-**Per Base Sequence Quality**
+
+-![](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/per_base_quality.png)
+
+-A warning will be issued if the lower quartile for any base is less than 10, or if the median for any base is less than 25.
+
+-This module will raise a failure if the lower quartile for any base is less than 5 or if the median for any base is less than 20.
+
+-Per Sequence Quality Scores****
+
+![](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/per_sequence_quality.png)
+
+
 
 
 
