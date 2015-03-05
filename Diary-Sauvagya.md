@@ -1,6 +1,16 @@
 **March 2,2015**
 
--
+-Started doing FastQC on UPPMAX. I am using the fasqc 0.11.2 Version of it as it is the latest release and they have 
+
+* Fixed incorrect warn/fail defaults for per-seq quality plot
+
+* Fixed memory leaks in Kmer and per-seq quality modules
+
+* Added an option to use a custom limits file
+
+* Fixed a bug in the naming of the folder inside the zip output file
+
+* Fixed a bug in the --extract option
 
 
 
