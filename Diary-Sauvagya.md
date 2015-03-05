@@ -8,8 +8,11 @@
 **March 1,2015**
 
 -Finally fixed the UPPMAX access issue with Cisco Anyconnect Secure Mobility Client (VPN Proxy); hopefully I will be able to perform the FastQC on the data set tomorrow.
+
 -Had a look at the STAR outputs which have been done by Matthew. It's in the directory /proj/g2015009/nobackup/cyto-rna/data/STAR.
+
 -The output seems to be good. 
+
 -The U2OS set shows 86% uniquely mapped, 9% unmapped and 5% multiple loci mapped which is considerably a good result.  
 
 
@@ -17,21 +20,30 @@
 
 
 -As I am not being able to access UPPMAX till now, so I have decided to look for some literature on DESeq, asof now it seems to be the most preferred tool of choice by the group for differential expression. 
+
 -Started reading Anders and Huber's paper(2010) on DESeq.
+
 -Got to understand the importance of statistical methodology for sequence count data. 
 
 
 **February 27, 2015**
 
 -I am still facing a problem logging in to my UPPMAX account, tried both from Linux and Windows platform, but got the same disappointing errors in both the cases. 
+
 -Tried to use the ssh command; but got the error all the time:
 ssh sauvagya@milou.uppmax.uu.se
 ssh_exchange_identification: read: Connection reset by peer
+
 -I am kind of annoyed now with this problem.
+
 -Contacted Benjamin Sigurgeirsson regarding this issue.
+
 -Benjamin is trying to upload the raw data on the project folder, so I can download it and work on it locally; but it doesn't seem to a viable option as the data is ~90 GB.
+
 -Had a meeting with the other group members at KTH this afternoon.
+
 -We have decided upon using HTSeq for the read count and quality control measure after the mapping is done.
+
 -I have not got any reply back from the uppmax support regarding the access issue. 
 
 
@@ -41,7 +53,9 @@ ssh_exchange_identification: read: Connection reset by peer
 -Found the basic information about FastQC on the developer's website 
 [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
 
+
 -Initially it looks good and stable as it mature coded and runs on JAVA Runtime environment.
+
 -I have faced a problem connecting with the UPPMAX account from my system, hope it's a temporary error.
 
 
@@ -50,10 +64,15 @@ ssh_exchange_identification: read: Connection reset by peer
 
 
 -Conference call with the other members of the group to assign tasks.
+
 -We came upon with the conclusion that we need to look at the quality of the data we have in hands.
+
 -To perform the initial quality check, FastQC seems to be a trustworthy option.
+
 -I am responsible to perform the FastQC, when I am done, Matthew is supposed to take over the task to perform the STAR as we have decided to use it for the mapping previously.
+
 -Before I start performing the FastQC, I need to go through some articles related to its' performance studies.
+
 -As the quality control has not been discussed in the lectures in details, I have to put my own effort to find some satisfactory proof to convince myself for performing FastQC.    
 
 
