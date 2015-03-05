@@ -24,7 +24,7 @@ This module never raises an error or warning.
 
 -**Per Base Sequence Quality**
 
--![](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/per_base_quality.png)
+![](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/per_base_quality.png)
 
 -A warning will be issued if the lower quartile for any base is less than 10, or if the median for any base is less than 25.
 
