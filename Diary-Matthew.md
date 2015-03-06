@@ -4,6 +4,7 @@
   * Per base sequence content (only in the first 10 bases some biases towards A and T)
   * Overrepresented sequences (this is only the TruSeq Adapter)
   * Kmer content (seems to be mostly adapter related, though there are two 6-mers that don't seem to be part of the adapter but could simply be mutations/read errors)
+  * Sequence duplication gives a warning as there are a significant amount of reads with a duplication level of >10.
 
 ### 3 Mar 2015
 * Meeting after the presentation:
