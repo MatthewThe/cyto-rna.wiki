@@ -1,6 +1,7 @@
 **6 March**
 
 _Video conferance meeting:_
+
 I will look into DEseq and will start to work with it as soon as the htseq is ready. The goal is to finish it before the next seminar on Monday, so we can evaluate if something needs redoing etc.
 
 **3 March**
