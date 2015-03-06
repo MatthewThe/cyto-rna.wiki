@@ -5,6 +5,7 @@
   * Overrepresented sequences (this is only the TruSeq Adapter)
   * Kmer content (seems to be mostly adapter related, though there are two 6-mers that don't seem to be part of the adapter but could simply be mutations/read errors)
   * Sequence duplication gives a warning as there are a significant amount of reads with a duplication level of >10.
+* From the [STAR developer website](http://gingeraslab.cshl.edu/STAR/STARintro.htm): "STAR performs an “auto”-trimming of the poor quality read ends"
 
 ### 3 Mar 2015
 * Meeting after the presentation:
