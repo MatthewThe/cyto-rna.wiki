@@ -5,7 +5,7 @@
   * Overrepresented sequences (this is only the TruSeq Adapter)
   * Kmer content (seems to be mostly adapter related, though there are two 6-mers that don't seem to be part of the adapter but could simply be mutations/read errors)
   * Sequence duplication gives a warning as there are a significant amount of reads with a duplication level of >10.
-* From the [STAR developer website](http://gingeraslab.cshl.edu/STAR/STARintro.htm): "STAR performs an “auto”-trimming of the poor quality read ends"
+* From the [STAR developer website](http://gingeraslab.cshl.edu/STAR/STARintro.htm): "STAR performs an “auto”-trimming of the poor quality read ends". From [this page](https://www.biostars.org/p/91337/) I understand that STAR uses something called "soft-trimming" which performs a clipping that somehow maximizes alignment scores.
 * Another benchmarking article about DE [_Seyednasrollah et al. 2013_](http://bib.oxfordjournals.org/content/early/2013/12/02/bib.bbt086.full). The conclusion is that DESeq is the safest choice, though limma might be an interesting candidate as well since it is a bit faster.
 
 ### 3 Mar 2015
