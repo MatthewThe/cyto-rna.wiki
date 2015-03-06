@@ -18,7 +18,9 @@ STAR data:
 /proj/g2015009/nobackup/cyto-rna/data/STAR/
 
 ------------------------------ *** ------------------------------
+
 _Because of me moving, the discipline of writing in the log has been more or less absent. Therefore I will try to briefly summerize my work._
+
 ------------------------------ *** ------------------------------
 
 **20 February -- Presentation day!**
