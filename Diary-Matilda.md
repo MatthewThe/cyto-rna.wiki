@@ -1,8 +1,10 @@
 **6 March**
+
 _Voice chat meeting:_
 I will look into DEseq and will start to work with it as soon as the htseq is ready. The goal is to finish it before the next seminar on Monday, so we can evaluate if something needs redoing etc.
 
 **3 March**
+
 I tried samtools view file.bam | htseq-count (options) - GTF > counts.txt in order to prevent the need of converting BAM files to SAM files before running htseq-count, but failed. Only ran htseq for one data set. I tried running it for several, but I got kicked out from uppmax every time I tried.
 
 Running htseq-count for one file:
