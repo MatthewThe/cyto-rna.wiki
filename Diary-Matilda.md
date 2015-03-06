@@ -1,6 +1,6 @@
 **6 March**
 
-_Voice chat meeting:_
+_Video conferance meeting:_
 I will look into DEseq and will start to work with it as soon as the htseq is ready. The goal is to finish it before the next seminar on Monday, so we can evaluate if something needs redoing etc.
 
 **3 March**
@@ -25,11 +25,43 @@ _Because of me moving, the discipline of writing in the log has been more or les
 
 ---------------------------------------- *** ----------------------------------------
 
+**3 March --  Seminar day**
+
+We presented the project and how far we have gotten to the other students taking this course. As of yet, no major problems are encountered, except for the fact that the access to Uppmax is a little shaky. 
+
+Because of me having a second presentation this day, I have not yet started the HTseq analysis. I will do it this evening. Next meeting is on Friday.
+
+**2 March**
+
+Sauvagya has finished his analysis with FastQC. I skimmed through the results. Matthew will have a brief look and see what kind of automatic trimming that is performed by STAR. 
+**27 February**
+
+_Project meeting:_
+We decided to use HTseq for read counting and QC. Because of a report deadline on the 1 March, I will start with HTseq after the weekend. Sauvagya still has issues with his Uppamx account. If we, after being able to use FastQC realise there are some issues with the STAR mapping, we will redo it. But because of the fear of running out of time if we wait with the mapping and using HTseq we will keep going while we wait. DEseq was mentioned for the differential expression analysis, we will probably choose to use this tool. Matthew will however do some research on this and we will decide on what to use on Friday.
+
+Matthew has finished mapping with STAR. The data is found in the project folder on Uppmax: /proj/g2015009/nobackup/cyto-rna/data/STAR.
+
+**25 February**
+
+_Video conferance meeting:_
+We decided to used STAR and FastQC. Sauvagya was assigned to start working with FastQC and Matthew to work with STAR. Sauvagya currently has some issues with his Uppmax account, but will try to work it out as soon as possible. I will look into what to use for steps 3 and 4 in our project pipeline. Deadline 27 February, which is our next meeting. I will also look more closely into STAR.
+
 **23 February**
 
+Since I spent most of the weekend moving all my furniture I did not really have much time to study. Thus, since Matthew and Sauvagya already had done some research on what tools to use, I briefly read the same articles. 
+
+After reading this and briefly skimming through the proof-of-concept for STAR, my suggestion for the project pipeline is:
+
+* FastQC for a quality check to asses whether the data needs trimming before mapping.
+* STAR for mapping
+(or possible TopHat for mapping).
+
+STAR is faster than TopHat so this seems to be the better choice in our case.
 
 
-**20 February -- Presentation day!**
+---------------------------------------- *** ----------------------------------------
+
+**20 February -- Seminar day**
 
 Today the first of the three seminars took place. We presented our project to the rest of the group and started planning deadlines for the project outline. Since I am not so familiar with Git I will start by playing around with it a little to become more familiar with it . On Wednesday next week, we are supposed to have made a list of suggestions of trimming and mapping tools for our data. We will then decide on which of these we will use and start looking in to how to use them. The list of tool suggestions is to be posted here on the wiki.
 
