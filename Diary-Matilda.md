@@ -13,7 +13,7 @@ I tried samtools view file.bam | htseq-count (options) - GTF > counts.txt in ord
 Running htseq-count for one file:
 samtools view 10_total_A431_1.outputAligned.sortedByCoord.out.bam -o 10_total_A431.sam
 
-htseq-count -m intersection-strict -t exon -i gene_id 10_total_A431.sam /proj/g2015009/BB2490/LAB3/hg19.RefSeq.refFlat.gtf > htseqcount_10_total_A431_out.txt
+htseq-count -m intersection-strict -t exon -i gene_id 13_cyto_U2OS.sam /proj/g2015009/BB2490/LAB3/hg19.RefSeq.refFlat.gtf > htseqcount_13_cyto_U2OS_out.txt
 
 Genomic features (file):
 /proj/g2015009/BB2490/LAB3/hg19.RefSeq.refFlat.gtf
