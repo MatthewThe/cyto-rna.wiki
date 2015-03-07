@@ -1,3 +1,7 @@
+**7 March**
+
+Today I finished the htseq analysis. The data files are in the same directories as the STAR data. I did some research on DEseq as well and it is up for tomorrow!
+
 **6 March**
 
 Since Uppmax kept kicking me out of my login session I couldn't finish running the htseq analysis. I will keep going tomorrow and hopefully finish it then. About half of it is finished.
@@ -11,9 +15,9 @@ I will look into DEseq and will start to work with it as soon as the htseq is re
 I tried samtools view file.bam | htseq-count (options) - GTF > counts.txt in order to prevent the need of converting BAM files to SAM files before running htseq-count, but failed. Only ran htseq for one data set. I tried running it for several, but I got kicked out from uppmax every time I tried.
 
 Running htseq-count for one file:
-samtools view 10_total_A431_1.outputAligned.sortedByCoord.out.bam -o 10_total_A431.sam
+samtools view 24_cyto_A431_1.outputAligned.sortedByCoord.out.bam -o 24_cyto_A431.sam
 
-htseq-count -m intersection-strict -t exon -i gene_id 13_cyto_U2OS.sam /proj/g2015009/BB2490/LAB3/hg19.RefSeq.refFlat.gtf > htseqcount_13_cyto_U2OS_out.txt
+htseq-count -m intersection-strict -t exon -i gene_id 24_cyto_A431.sam /proj/g2015009/BB2490/LAB3/hg19.RefSeq.refFlat.gtf > htseqcount_24_cyto_A431_out.txt
 
 Genomic features (file):
 /proj/g2015009/BB2490/LAB3/hg19.RefSeq.refFlat.gtf
