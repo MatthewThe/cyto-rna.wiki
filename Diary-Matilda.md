@@ -1,3 +1,23 @@
+**8 March**
+
+Differential expression in the tissue samples is determined by using DESeq (R/Bioconductor). I had a hard time to load the DESeq library on Uppmax, so I did it locally on my computer instead. I downloaded all the htseq-count data from each subdirectory in /proj/g2015009/nobackup/cyto-rna/data/STAR/ on Uppmax.
+
+This document has been very helpful in my work: http://bioconductor.org/packages/release/bioc/vignettes/DESeq/inst/doc/DESeq.pdf
+
+The data from each data file with a name such as "htseqcount_01_total_U2OS_out.txt" is read into R by:
+
+data1<-read.table('htseqcount_01_total_U2OS_out.txt',sep="\t")
+
+A table containing the counts from all data sets is created (data) with one column for each data set. For all the data in this table, the following commands where run:
+
+cds = newCountDataSet(data,conds)
+cds = estimateSizeFactors(cds)
+cds = estimateDispersions(cds)
+
+where conds contains the labels of the columns in table "data". If I understood what I am doing correctly, this should give me some information regarding differential expression in cell line U2OS: res_U2OS = nbinomTest(cds,"total_U2OS","cyto_U2OS").
+
+And then there were lots of waiting....
+
 **7 March**
 
 Today I finished the htseq analysis. The data files are in the same directories as the STAR data. I did some research on DEseq as well and it is up for tomorrow!
