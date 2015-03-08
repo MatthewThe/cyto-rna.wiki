@@ -11,7 +11,9 @@ data1<-read.table('htseqcount_01_total_U2OS_out.txt',sep="\t")
 A table containing the counts from all data sets is created (data) with one column for each data set. For all the data in this table, the following commands where run:
 
 cds = newCountDataSet(data,conds)
+
 cds = estimateSizeFactors(cds)
+
 cds = estimateDispersions(cds)
 
 where conds contains the labels of the columns in table "data". If I understood what I am doing correctly, this should give me some information regarding differential expression in cell line U2OS: res_U2OS = nbinomTest(cds,"total_U2OS","cyto_U2OS").
