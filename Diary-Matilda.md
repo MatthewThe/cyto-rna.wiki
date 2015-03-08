@@ -16,9 +16,7 @@ cds = estimateSizeFactors(cds)
 
 cds = estimateDispersions(cds)
 
-where conds contains the labels of the columns in table "data". If I understood what I am doing correctly, this should give me some information regarding differential expression in cell line U2OS: res_U2OS = nbinomTest(cds,"total_U2OS","cyto_U2OS").
-
-And then there were lots of waiting....
+where conds contains the labels of the columns in table "data". If I understood what I am doing correctly, this should give me some information regarding differential expression in cell line U2OS: res_U2OS = nbinomTest(cds,"total_U2OS","cyto_U2OS"). The same was done for each of the cell lines which gave me something to work with!
 
 **7 March**
 
