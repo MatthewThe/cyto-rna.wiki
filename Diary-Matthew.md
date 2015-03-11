@@ -7,6 +7,11 @@ A431 | 226 | 425 | 586
 U251 | 398 | 641 | 837
 U2OS | 98 | 176 | 246
 
+* More information about the cell lines from _Akan et al. 2012_:
+  * A431: cell line for epidermoid carcinoma; 3,359 publications; epidermoid carcinoma in the vulva of an 85-year-old patient; This cell line expresses high levels of epidermal growth factor receptor (EGFR) and is often used to investigate cell proliferation and apoptosis. 
+  * U251MG glioblastoma cell line (over 1,200 published articles) established from a male's brain tissue   
+  * U2OS is an osteosarcoma cell line derived from a 15-year-old female. Osteosarcoma tumors arise from cells of mesenchymal origin that differentiate to osteoblasts. It is the most common form of bone cancer, responsible for 2.4% of all malignancies in pediatric patients, and its triggers are currently not known. U2OS is a common choice for osteosarcoma research: 35% of the articles associated with the osteosarcoma Medical Subject Headings (MeSH) term in the PubMed database have used this cell line.
+
 ### 10 Mar 2015
 * Conversation with Matilda about how to see for a gene if it is expressed higher in total or in cytoplasm. Her command was `res_U2OS = nbinomTest(cds,"total_U2OS","cyto_U2OS")` and from the DESeq documentation we derived that a negative value in the log2foldChange meant that it was higher expressed in total RNA and a positive value that it was higher expressed in the cytoplasm.
 * Matilda put the DESeq results in the project folder, did not have time to check them out yet.
