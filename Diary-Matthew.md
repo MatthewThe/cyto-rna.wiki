@@ -65,7 +65,7 @@ ZNF514
   * Intersection of U251 and U2OS : 42 (union: 254)
 * found a tool to make nice pie charts about e.g. function of a list of genes: http://pantherdb.org/
 * The intersection approach does not give a lot of statistical power due to the small sample size (11 and 23). Maybe it is better to consider the results per cell line.
-* Compared to _Werne Solnestam et al. 2012_ that used a p-value cut-off, we have quite a lot less DE genes (they had between 1000 and 2700 DE genes for each of the different cell lines and around 500 in common). The trend that U2OS had less DE genes is the same, but A431 has more DE genes than U251 in their study, contrary to our findings.
+* Compared to _Werne Solnestam et al. 2012_ that used a p-value cut-off of 0.001 (roughly equal to a q-value threshold of 0.03), we have quite a lot less DE genes (they had between 1000 and 2700 DE genes for each of the different cell lines and around 500 in common). The trend that U2OS had less DE genes is the same, but A431 has more DE genes than U251 in their study, contrary to our findings.
 * generated my own bar plots based on the pantherdb results:
 <br /><img src="images/biological_process_high_cyto.png" />
 <br /><img src="images/biological_process_high_total.png" />
