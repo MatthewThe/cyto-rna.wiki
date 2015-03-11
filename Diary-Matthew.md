@@ -1,7 +1,12 @@
+### 10 Mar 2015
+* Conversation with Matilda about how to see for a gene if it is expressed higher in total or in cytoplasm. Her command was `res_U2OS = nbinomTest(cds,"total_U2OS","cyto_U2OS")` and from the DESeq documentation we derived that a negative value in the log2foldChange meant that it was higher expressed in total RNA and a positive value that it was higher expressed in the cytoplasm.
+* Matilda put the DESeq results in the project folder, did not have time to check them out yet.
+
 ### 9 Mar 2015
 * Meeting after poster seminar:
   * Matilda finished DESeq runs, but was unsure how to interpret the results.
   * Matilda will put the DE genes at FDR levels 1%,5% and 10% in the project folder and we will try to look for patterns. First of all we can start by finding genes that are DE in all 3 cell lines or in 2 out of the 3 cell lines. One possible resource for finding information about genes is [GeneOntology](http://geneontology.org/).
+  * Next meeting on Wednesday for discussion of the first findings.
 
 ### 6 Mar 2015
 * Meeting over Hangouts:
