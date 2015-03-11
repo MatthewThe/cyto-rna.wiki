@@ -3,9 +3,9 @@
 
 cell line | 1% FDR | 5% FDR | 10% FDR
 ----------|-------:|-------:|--------:
-A431 | 227 | 426 | 587
-U251 | 399 | 642 | 838
-U2OS | 99 | 177 | 247
+A431 | 226 | 425 | 586
+U251 | 398 | 641 | 837
+U2OS | 98 | 176 | 246
 
 ### 10 Mar 2015
 * Conversation with Matilda about how to see for a gene if it is expressed higher in total or in cytoplasm. Her command was `res_U2OS = nbinomTest(cds,"total_U2OS","cyto_U2OS")` and from the DESeq documentation we derived that a negative value in the log2foldChange meant that it was higher expressed in total RNA and a positive value that it was higher expressed in the cytoplasm.
