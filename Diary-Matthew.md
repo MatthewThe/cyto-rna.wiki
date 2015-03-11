@@ -53,6 +53,16 @@ ZNF514
   * Intersection of A431 and U251 : 147 (union: 477)
   * Intersection of A431 and U2OS : 36 (union: 282)
   * Intersection of U251 and U2OS : 63 (union: 427)
+* Summary of intersections and unions if only genes higher DE expressed in cytoplasm are considered:
+  * Intersection of all gene sets: 11 (union: 212)
+  * Intersection of A431 and U251 : 50 (union: 205)
+  * Intersection of A431 and U2OS : 12 (union: 107)
+  * Intersection of U251 and U2OS : 21 (union: 173)
+* Higher DE expressed in total-RNA:
+  * Intersection of all gene sets: 23 (union: 293)
+  * Intersection of A431 and U251 : 96 (union: 273)
+  * Intersection of A431 and U2OS : 24 (union: 175)
+  * Intersection of U251 and U2OS : 42 (union: 254)
 
 ### 10 Mar 2015
 * Conversation with Matilda about how to see for a gene if it is expressed higher in total or in cytoplasm. Her command was `res_U2OS = nbinomTest(cds,"total_U2OS","cyto_U2OS")` and from the DESeq documentation we derived that a negative value in the log2foldChange meant that it was higher expressed in total RNA and a positive value that it was higher expressed in the cytoplasm.
