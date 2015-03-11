@@ -64,6 +64,7 @@ ZNF514
   * Intersection of A431 and U2OS : 24 (union: 175)
   * Intersection of U251 and U2OS : 42 (union: 254)
 * found a tool to make nice pie charts about e.g. function of a list of genes: http://pantherdb.org/
+* generated my own bar plots based on the pantherdb results:
 <br /><img src="images/biological_process_high_cyto.png" />
 <br /><img src="images/biological_process_high_total.png" />
 <br /><img src="images/molecular_function_high_cyto.png" />
