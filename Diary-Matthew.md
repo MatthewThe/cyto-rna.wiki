@@ -63,6 +63,8 @@ ZNF514
   * Intersection of A431 and U251 : 96 (union: 273)
   * Intersection of A431 and U2OS : 24 (union: 175)
   * Intersection of U251 and U2OS : 42 (union: 254)
+* found a tool to make nice pie charts about e.g. function of a list of genes: http://pantherdb.org/
+* The intersection approach does not give a lot of statistical power due to the small sample size (11 and 23). Maybe it is better to consider the results per cell line.
 
 ### 10 Mar 2015
 * Conversation with Matilda about how to see for a gene if it is expressed higher in total or in cytoplasm. Her command was `res_U2OS = nbinomTest(cds,"total_U2OS","cyto_U2OS")` and from the DESeq documentation we derived that a negative value in the log2foldChange meant that it was higher expressed in total RNA and a positive value that it was higher expressed in the cytoplasm.
