@@ -1,3 +1,15 @@
+### 9 Mar 2015
+* Meeting after poster seminar:
+  * Matilda finished DESeq runs, but was unsure how to interpret the results.
+  * Matilda will put the DE genes at FDR levels 1%,5% and 10% in the project folder and we will try to look for patterns. First of all we can start by finding genes that are DE in all 3 cell lines or in 2 out of the 3 cell lines. One possible resource for finding information about genes is [GeneOntology](http://geneontology.org/).
+
+### 6 Mar 2015
+* Meeting over Hangouts:
+  * Conclusion after FastQC, no need to preprocess reads
+  * Matilda will do DESeq
+  * Read _Werne Solnestam et al. 2012_ again to see what reasons they found behind DE
+  * Depending on DESeq results we can decide the next course of action
+
 ### 5 Mar 2015
 * Looking at [one of the FastQC results](https://export.uppmax.uu.se/g2015009/07_total_U251_1_fastqc.html) the following categories have errors:
   * Per base sequence quality (after 40bp the quality drops below 28 (yellow zone) and after 85bp the quality drops below 20 (red zone))
