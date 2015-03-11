@@ -2,7 +2,7 @@
 * Number of differentially expressed genes from the DESeq results:
 
 cell line | 1% FDR | 5% FDR | 10% FDR
-----------|--------|--------|---------
+----------|-------:|-------:|--------:
 A431 | 227 | 426 | 587
 U251 | 399 | 642 | 838
 U2OS | 99 | 177 | 247
