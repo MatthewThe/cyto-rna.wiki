@@ -1,3 +1,11 @@
+** 9 March**
+
+Today we had a poster seminar.
+
+After discussing what to do with the DEseq results with Matthew and Sauvagya, we decided to create files containing diferentially expressed genes filtered at FDR levels of 1, 5 and 10 % for each cell line. Then we will look for patterns in these and see what the cell lines have in common etc. A suggestion for a tool to use for this is:
+
+http://geneontology.org/
+
 **8 March**
 
 Differential expression in the tissue samples is determined by using DESeq (R/Bioconductor). I had a hard time to load the DESeq library on Uppmax, so I did it locally on my computer instead. I downloaded all the htseq-count data from each subdirectory in /proj/g2015009/nobackup/cyto-rna/data/STAR/ on Uppmax.
