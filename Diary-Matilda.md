@@ -1,15 +1,39 @@
 **13 March**
+_Video conferance meeting:_
 
-I ran DEseq with the results after the new htseq analysis in the same manner as before.
+We discussed briefly what is left to do in the project. We started discussing how to make the poster, what to present and how. Sauvagya is going to have a look at that this weekend and make a draught until we meet next week to make the final version. Matthew will send an email to Olof and Benjamin to fish for clues as to whether we are on the right track or if we have missed something in the project outline and what results to expect. I will finish the DEseq and htseq for the other two cell lines if needed. We will all look for tools to identify gene functions in order to allow us to interpret the results after DEseq.
 
-res = nbinomTest( cds, "total", "cyto")
+Matthew was fast when it came to finding gene identifiers and here is a list of the ones he presented:
+* http://david.abcc.ncifcrf.gov/home.jsp
+* http://pantherdb.org/
+* http://bioinformatics.mdanderson.org/MicroarrayCourse/Lectures09/Pathway%20Analysis.pdf (helpful info?)
 
-This resulted in the following amounts of differentially expressed genes:
+I ran DEseq with the results after the new htseq analysis in the same manner as before (res = nbinomTest( cds, "total", "cyto"))
+
+This resulted in the following amounts of differentially expressed genes in the U2OS cell line:
 * 2007 at 1 % FDR
 * 3367 at 5 % FDR
 * 4316 at 10 % FDR
 
-This is substantially higher numbers than what was encountered after the previous htseq analysis (then the numbers were 92, 176, 246 for FDR levels of 1, 5, 10 % respectively). 
+This is substantially higher numbers than what was encountered after the previous htseq analysis (then the numbers were 92, 176, 246 for FDR levels of 1, 5, 10 % respectively). Thus we will redo the htseq analysis for the other two cell lines as well which results in a super-fun Friday night for me! (:
+
+**12 March**
+
+I ran htseq for all data sets for the cell line U2OS. We decided that we would redo the htseq analysis for all the samples if the number of DE genes after this new htseq was significantly different from the previously obtained DE genes we will redo them all.
+
+The gtf file (Gene annotation on reference-chromosomes/patches/scaffolds/haplotypes) was found at this web page: http://www.gencodegenes.org/releases/21.html
+
+Because of some internet issues I did not have the opportunity to do the DEseq analysis as well. I will do it first thing in the morning.
+
+**11 March**
+
+Matthew interpreted the results I uploaded to the project folder and made some plots describing what the DE genes are in the different tissues. I had a look at these data. 
+
+After discussing these results with the rest of the group we decided that the difference between the number of DE genes in the tissues were significantly lower than the the numbers encountered in the reference article _Werne Solnestam et al. 2012_. Therefore we decided to redo the htseq analysis with a newer gtf flie as a reference and also with the option -s no while running the htseq. So this will be something for me to do tomorrow!
+
+**10 March**
+
+I had a hard time to understand if it was a positive or negative log2foldChange that indicated higher or lower expressed gene in total and cytoplasm. Matthew helped me to figure this out. I filtered the results from the DESeq with an FDR level of 1, 5, and 10 %, created one file containing the DE genes for each level and put them in the project folder. 
 
 **9 March**
 
