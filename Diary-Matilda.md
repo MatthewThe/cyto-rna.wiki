@@ -6,8 +6,9 @@ res = nbinomTest( cds, "total", "cyto")
 
 This resulted in the following amounts of differentially expressed genes:
 
-{|       |1 %    |5 %    |10 %   |
-|U2OS   |2008   |3368   |4317   |}
+* 2008 at 1 % FDR
+* 3368 at 5 % FDR
+* 4317 at 10 % FDR
 
 ** 9 March**
 
