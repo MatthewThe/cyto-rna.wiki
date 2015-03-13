@@ -1,3 +1,23 @@
+** 13 March **
+
+I ran DEseq with the results after the new htseq analysis in the same manner as before.
+
+res = nbinomTest( cds, "total", "cyto")
+
+This resulted in the following amounts of differentially expressed genes:
+
+{|
+|
+|1 %
+|5 %
+|10 %
+|-
+|U2OS
+|2008
+|3368
+|4317
+|}
+
 ** 9 March**
 
 Today we had a poster seminar.
