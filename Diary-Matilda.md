@@ -1,4 +1,4 @@
-** 13 March **
+**13 March**
 
 I ran DEseq with the results after the new htseq analysis in the same manner as before.
 
@@ -11,7 +11,7 @@ This resulted in the following amounts of differentially expressed genes:
 
 This is substantially higher numbers than what was encountered after the previous htseq analysis (then the numbers were 92, 176, 246 for FDR levels of 1, 5, 10 % respectively). 
 
-** 9 March**
+**9 March**
 
 Today we had a poster seminar.
 
