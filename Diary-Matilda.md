@@ -1,6 +1,6 @@
 **13 March**
-_Video conferance meeting:_
 
+_Video conferance meeting:_
 We discussed briefly what is left to do in the project. We started discussing how to make the poster, what to present and how. Sauvagya is going to have a look at that this weekend and make a draught until we meet next week to make the final version. Matthew will send an email to Olof and Benjamin to fish for clues as to whether we are on the right track or if we have missed something in the project outline and what results to expect. I will finish the DEseq and htseq for the other two cell lines if needed. We will all look for tools to identify gene functions in order to allow us to interpret the results after DEseq.
 
 Matthew was fast when it came to finding gene identifiers and here is a list of the ones he presented:
