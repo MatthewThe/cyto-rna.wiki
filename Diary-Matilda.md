@@ -5,10 +5,11 @@ I ran DEseq with the results after the new htseq analysis in the same manner as 
 res = nbinomTest( cds, "total", "cyto")
 
 This resulted in the following amounts of differentially expressed genes:
+* 2007 at 1 % FDR
+* 3367 at 5 % FDR
+* 4316 at 10 % FDR
 
-* 2008 at 1 % FDR
-* 3368 at 5 % FDR
-* 4317 at 10 % FDR
+This is substantially higher numbers than what was encountered after the previous htseq analysis (then the numbers were 92, 176, 246 for FDR levels of 1, 5, 10 % respectively). 
 
 ** 9 March**
 
