@@ -2,6 +2,7 @@
 
 The DESeq analysis of the new htseq data is finished and can be found in /proj/g2015009/nobackup/cyto-rna/data/STAR/ on uppmax. The number of differentially expressed genes in the tissues for different FDR levels are presented below.
 
+***
 Number of differentially expressed genes (total vs. cyto) in U2OS:
 * 2007 FDR 1 %
 * 3367 FDR 5 %
@@ -16,14 +17,15 @@ Number of differentially expressed genes (total vs. cyto) in A431:
 * 5162 FDR 1 %
 * 6858 FDR 5 %
 * 7919 FDR 10 %
+***
 
 **13 March**
 
-***
+---------------***----------------
 
 htseq finished for all cell lines
 
-***
+---------------***----------------
 
 
 
