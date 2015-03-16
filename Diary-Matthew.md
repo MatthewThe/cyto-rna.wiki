@@ -27,6 +27,7 @@ Intersection of U251 and U2OS : 513 (union: 2228)
 * The functional annotation clustering seems to cluster based on the common genes, resulting in a non-redundant list of terms.
 * [Pleckstrin homology](http://en.wikipedia.org/wiki/Pleckstrin_homology_domain) terms seem to be a bit higher expressed in the cyto reads. This might not be too surprising, since it is involved in intracellular signaling.
 * SP_PIR_KEYWORD stands for Swiss-Prot (SP) and Protein Information Resource (PIR) keywords (as mentioned in [this study](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3306320/), which seems to use DAVID or something similar to visualize gene set results)
+* UP_SEQ_FEATURE is UniProt sequence feature.
 * Found a [tutorial](http://www.cs.wustl.edu/~zhang/teaching/cs517/Spring12/CourseProjects/david_tut/david_tut.htm) for DAVID.
 
 ### 13 Mar 2015
