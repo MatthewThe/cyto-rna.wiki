@@ -1,5 +1,25 @@
 ### 16 Mar 2015
 * The results with the new flag for HT-seq greatly improves the results with 2000-5000 DE genes per cell line.
+* Summary DE genes, higher in total at FDR 1%:
+```
+A431: 2778
+U251: 2040
+U2OS: 1260
+Intersection of A431 and U251 : 1642 (union: 3176)
+Intersection of A431 and U2OS : 910 (union: 3128)
+Intersection of U251 and U2OS : 892 (union: 2408)
+Intersection of all gene sets: 783 (union: 3417)
+```
+* Summary DE genes, higher in cyto at FDR 1%:
+```
+A431: 2384
+U251: 1994
+U2OS: 747
+Intersection of all gene sets: 349 (union: 3189)
+Intersection of A431 and U251 : 1352 (union: 3026)
+Intersection of A431 and U2OS : 420 (union: 2711)
+Intersection of U251 and U2OS : 513 (union: 2228)
+```
 
 ### 13 Mar 2015
 * Meeting over hangouts:
