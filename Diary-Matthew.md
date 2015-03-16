@@ -20,6 +20,7 @@ Intersection of A431 and U251 : 1352 (union: 3026)
 Intersection of A431 and U2OS : 420 (union: 2711)
 Intersection of U251 and U2OS : 513 (union: 2228)
 ```
+* The Ensembl gene IDs are apparently concatenated with a Gencode version number. To get the original Ensembl gene ID, split off the part after the `.`.
 
 ### 13 Mar 2015
 * Meeting over hangouts:
