@@ -1,3 +1,14 @@
+### 16 Mar 2015
+* The results with the new flag for HT-seq greatly improves the results with 2000-5000 DE genes per cell line.
+
+### 13 Mar 2015
+* Meeting over hangouts:
+  * Matilda is redoing HT-seq + DESeq with the `-s no` flag for HT-seq
+  * We will all look for more tools to analyze lists of genes
+  * Ask Olof and Benjamin if we are on the right track with our DESeq result analysis
+  * Sauvagya will start on some poster lay-outs
+* [DAVID](http://david.abcc.ncifcrf.gov/list.jsp) might be another good candidate to analyze lists of genes. Contrary to PantherDB, DAVID also presents some p-values (how are these calculated?) which hopefully automatically takes into account the occurance frequency of common GO terms.
+
 ### 11 Mar 2015
 * Number of differentially expressed genes from the DESeq results:
 
