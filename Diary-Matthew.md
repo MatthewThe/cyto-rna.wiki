@@ -21,6 +21,7 @@ Intersection of A431 and U2OS : 420 (union: 2711)
 Intersection of U251 and U2OS : 513 (union: 2228)
 ```
 * The Ensembl gene IDs are apparently concatenated with a Gencode version number. To get the original Ensembl gene ID, split off the part after the `.`.
+* Looking at the chromosome annotations, the total RNA reads are overrepresented on chromosomes 2, 5, 12, 4 (in that order, sorted by q-value 1% FDR), while cyto RNA reads are overrepresented on chromosomes 19, 17, 16, 22, 11.
 
 ### 13 Mar 2015
 * Meeting over hangouts:
