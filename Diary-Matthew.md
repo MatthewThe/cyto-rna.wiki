@@ -29,6 +29,7 @@ Intersection of U251 and U2OS : 513 (union: 2228)
 * SP_PIR_KEYWORD stands for Swiss-Prot (SP) and Protein Information Resource (PIR) keywords (as mentioned in [this study](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3306320/), which seems to use DAVID or something similar to visualize gene set results)
 * UP_SEQ_FEATURE is UniProt sequence feature.
 * Found a [tutorial](http://www.cs.wustl.edu/~zhang/teaching/cs517/Spring12/CourseProjects/david_tut/david_tut.htm) for DAVID.
+* Most of the unmapped gene ids in David are in the 23k or higher range, so these might be new genes from the h38 genome that were not present yet in h19.
 
 ### 13 Mar 2015
 * Meeting over hangouts:
