@@ -25,6 +25,7 @@ Intersection of U251 and U2OS : 513 (union: 2228)
 * Under GO-terms the abbreviations mean: BP = biological processes, CC = cellular componenents, MF = molecular function. FAT stands for a filtered version which excludes very broad terms.
 * Panther is integrated in DAVID under the gene ontology category (the 2 last entries)
 * The functional annotation clustering seems to cluster based on the common genes, resulting in a non-redundant list of terms.
+* [Pleckstrin homology](http://en.wikipedia.org/wiki/Pleckstrin_homology_domain) terms seem to be a bit higher expressed in the cyto reads. This might not be too surprising, since it is involved in intracellular signaling.
 
 ### 13 Mar 2015
 * Meeting over hangouts:
