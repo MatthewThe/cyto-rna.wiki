@@ -1,22 +1,37 @@
 ### 17 Mar 2015
 * Going through each of the databases in DAVID for the A431 cell line (the largest set) and list if there are any significant hits using FDR of 1%
 * High in cyto A431 (1870 gene ids found out of 2384):
-  * Disease
-    * GENETIC_ASSOCIATION_DB_DISEASE (12% hit): None
-    * GENETIC_ASSOCIATION_DB_DISEASE_CLASS (12% hit): None
-    * OMIM (12% hit): None
-  * Functional categories
-    * COG_ONTOLOGY (11% hit): None
-    * PIR_SEQ_FEATURE (6% hit): None
-    * SP_COMMENT_TYPE (92% hit): **3 hits**
-    * SP_PIR_KEYWORDS (95% hit): **7 hits**
-    * UP_SEQ_FEATURE (95% hit): **5 hits**
-  * Gene ontology
-    * GOTERM_BP_FAT (67% hit): **3 hits**
-    * GOTERM_CC_FAT (59% hit): **5 hits**
-    * GOTERM_MF_FAT (65% hit): **5 hits**
-    * PANTHER_BP_ALL (60% hit): None
-    * PANTHER_MF_ALL (63% hit): **3 hits**
+
+Category | %genes | hits
+:--------|-------:|-----:
+**Disease** ||
+GENETIC_ASSOCIATION_DB_DISEASE | 12% | None
+GENETIC_ASSOCIATION_DB_DISEASE_CLASS | 12% | None
+OMIM | 12% | None
+**Functional categories** ||
+COG_ONTOLOGY | 11% | None
+PIR_SEQ_FEATURE | 6% | None
+SP_COMMENT_TYPE | 92% | **3**
+SP_PIR_KEYWORDS | 95% | **7**
+UP_SEQ_FEATURE | 95% | **5**
+**Gene ontology** | |
+GOTERM_BP_FAT | 67% | **3**
+GOTERM_CC_FAT | 59% | **5**
+GOTERM_MF_FAT | 65% | **5**
+PANTHER_BP_ALL | 60% | None
+PANTHER_MF_ALL | 63% | **3**
+**General annotation** | |
+CHROMOSOME | 97% | **5**
+CYTOBAND | 97% | **~20**
+ENTREZ_GENE_SUMMARY | 46% | None
+HOMOLOGOUS_GENE | 93% | None
+OFFICIAL_GENE_SYMBOL | 98% | None
+PIR_SUMMARY | 49% | None
+SP_COMMENT | 89% | **1**
+**Literature** | |
+GENERIF_SUMMARY | 57% | None
+HIV_INTERACTION_PUBMED_ID | 6% | None  	
+PUBMED_ID | 97% | **~40**
 
 ### 16 Mar 2015
 * The results with the new flag for HT-seq greatly improves the results with 2000-5000 DE genes per cell line.
