@@ -32,6 +32,36 @@ SP_COMMENT | 89% | **1**
 GENERIF_SUMMARY | 57% | None
 HIV_INTERACTION_PUBMED_ID | 6% | None  	
 PUBMED_ID | 97% | **~40**
+**Main Accessions** | |
+ENSEMBL_GENE_ID | 100% | None
+ENTREZ_GENE_ID | 98% | None
+**Pathways** | |
+BBID | 2% | None
+BIOCARTA | 6% | None
+EC_NUMBER | 25% | None
+KEGG_PATHWAY | 24% | **1**
+PANTHER_PATHWAY | 13% | None
+REACTOME_PATHWAY | 16% | None
+**Protein Domains** | |
+BLOCKS | 48% | **1**
+COG_NAME | 11% | None
+INTERPRO | 84% | **3**
+PANTHER_FAMILY | 84% |
+PANTHER_SUBFAMILY | 58% |
+PFAM | 83% |
+PIR_SUPERFAMILY | 32% |
+PRINTS | 19% |
+PRODOM | 17% |
+PROFILE | 47% |
+PROSITE | 57% |
+SCOP_CLASS | 7% |
+SCOP_FAMILY | 7% |
+SCOP_FOLD | 7% |
+SCOP_SUPERFAMILY | 7% |  	
+SMART | 46% |
+SSF | 22% |
+TIGRFAMS | 9% |
+
 
 ### 16 Mar 2015
 * The results with the new flag for HT-seq greatly improves the results with 2000-5000 DE genes per cell line.
