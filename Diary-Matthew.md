@@ -2,159 +2,81 @@
 * Going through each of the databases in DAVID for the A431 cell line (the largest set) and list if there are any significant hits using a Benjamini-FDR cutoff of 1%
 * High in cyto A431 (1870 gene ids found out of 2384):
 
-Category | %genes | hits
-:--------|-------:|-----:
-**Disease** ||
-GENETIC_ASSOCIATION_DB_DISEASE | 12% | None
-GENETIC_ASSOCIATION_DB_DISEASE_CLASS | 12% | None
-OMIM | 12% | None
-**Functional categories** ||
-COG_ONTOLOGY | 11% | None
-PIR_SEQ_FEATURE | 6% | None
-SP_COMMENT_TYPE | 92% | **8**
-SP_PIR_KEYWORDS | 95% | **9**
-UP_SEQ_FEATURE | 95% | **6**
-**Gene ontology** | |
-GOTERM_BP_FAT | 67% | **3**
-GOTERM_CC_FAT | 59% | **8**
-GOTERM_MF_FAT | 65% | **6**
-PANTHER_BP_ALL | 60% | **2**
-PANTHER_MF_ALL | 63% | **4**
-**General annotation** | |
-CHROMOSOME | 97% | **5**
-CYTOBAND | 97% | **29**
-ENTREZ_GENE_SUMMARY | 46% | None
-HOMOLOGOUS_GENE | 93% | None
-OFFICIAL_GENE_SYMBOL | 98% | None
-PIR_SUMMARY | 49% | None
-SP_COMMENT | 89% | **1**
-**Literature** | |
-GENERIF_SUMMARY | 57% | None
-HIV_INTERACTION_PUBMED_ID | 6% | None  	
-PUBMED_ID | 97% | **35**
-**Main Accessions** | |
-ENSEMBL_GENE_ID | 100% | None
-ENTREZ_GENE_ID | 98% | None
-**Pathways** | |
-BBID | 2% | None
-BIOCARTA | 6% | None
-EC_NUMBER | 25% | None
-KEGG_PATHWAY | 24% | **1**
-PANTHER_PATHWAY | 13% | None
-REACTOME_PATHWAY | 16% | **1**
-**Protein Domains** | |
-BLOCKS | 48% | **1**
-COG_NAME | 11% | None
-INTERPRO | 84% | **3**
-PANTHER_FAMILY | 84% | None
-PANTHER_SUBFAMILY | 58% | None
-PFAM | 83% | **4**
-PIR_SUPERFAMILY | 32% | None
-PRINTS | 19% | None
-PRODOM | 17% | None
-PROFILE | 47% | **3**
-PROSITE | 57% | **6**
-SCOP_CLASS | 7% | None
-SCOP_FAMILY | 7% | None
-SCOP_FOLD | 7% | None
-SCOP_SUPERFAMILY | 7% | None
-SMART | 46% | **1**
-SSF | 22% | None
-TIGRFAMS | 9% | None
-**Protein Interaction** | |
-BIND | 25% | None
-DIP | 6% | None
-HIV_INTERACTION | 6% | None
-HIV_INTERACTION_CATEGORY | 6% | None
-MINT | 33% | None
-NCICB_CAPATHWAY_INTERACTION | 9% | None
-REACTOME_INTERACTION | 12% | None
-UCSC_TFBS | 95% | **106**
-**Tissue expression** | |
-CGAP_EST_QUARTILE | 77% | **301**
-CGAP_SAGE_QUARTILE | 76% | **223**
-GNF_U133A_QUARTILE | 70% | **20**
-PIR_TISSUE_SPECIFICITY | 29% | None
-UNIGENE_EST_QUARTILE | 81% | **48**
-UP_TISSUE | 93% | **9**
-
-* High in total A431 (2647 gene ids found out of 2778):
-
-Category | %genes | hits
-:--------|-------:|-----:
-**Disease** ||
-GENETIC_ASSOCIATION_DB_DISEASE | 14% | None
-GENETIC_ASSOCIATION_DB_DISEASE_CLASS | 14% | **1**
-OMIM | 18% | None
-**Functional categories** ||
-COG_ONTOLOGY | 13% | **3**
-PIR_SEQ_FEATURE | 8% | **5**
-SP_COMMENT_TYPE | 96% | **14**
-SP_PIR_KEYWORDS | 98% | **52**
-UP_SEQ_FEATURE | 98% | **30**
-**Gene ontology** | |
-GOTERM_BP_FAT | 75% | **86**
-GOTERM_CC_FAT | 58% | **66**
-GOTERM_MF_FAT | 71% | **39**
-PANTHER_BP_ALL | 67% | **20**
-PANTHER_MF_ALL | 68% | **20**
-**General annotation** | |
-CHROMOSOME | 99% | **9**
-CYTOBAND | 98% | **1**
-ENTREZ_GENE_SUMMARY | 52% | None
-HOMOLOGOUS_GENE | 98% | None
-OFFICIAL_GENE_SYMBOL | 99% | None
-PIR_SUMMARY | 54% | None
-SP_COMMENT | 95% | **10**
-**Literature** | |
-GENERIF_SUMMARY | 71% | None
-HIV_INTERACTION_PUBMED_ID | 10% | None  	
-PUBMED_ID | 98% | **103**
-**Main Accessions** | |
-ENSEMBL_GENE_ID | 100% | None
-ENTREZ_GENE_ID | 99% | None
-**Pathways** | |
-BBID | 2% | None
-BIOCARTA | 10% | None
-EC_NUMBER | 26% | **2**
-KEGG_PATHWAY | 28% | **7**
-PANTHER_PATHWAY | 16% | **4**
-REACTOME_PATHWAY | 21% | **2**
-**Protein Domains** | |
-BLOCKS | 51% | None
-COG_NAME | 13% | None
-INTERPRO | 90% | **18**
-PANTHER_FAMILY | 92% | None
-PANTHER_SUBFAMILY | 63% | None
-PFAM | 88% | **3**
-PIR_SUPERFAMILY | 36% | None
-PRINTS | 20% | **1**
-PRODOM | 14% | **2**
-PROFILE | 50% | **7**
-PROSITE | 61% | **20**
-SCOP_CLASS | 11% | None
-SCOP_FAMILY | 11% | None
-SCOP_FOLD | 11% | None
-SCOP_SUPERFAMILY | 11% | None
-SMART | 50% | **5**
-SSF | 22% | **1**
-TIGRFAMS | 9% | None
-**Protein Interaction** | |
-BIND | 37% | None
-DIP | 10% | None
-HIV_INTERACTION | 10% | None
-HIV_INTERACTION_CATEGORY | 10% | None
-MINT | 40% | None
-NCICB_CAPATHWAY_INTERACTION | 15% | None
-REACTOME_INTERACTION | 17% | **79**
-UCSC_TFBS | 98% | **97**
-**Tissue expression** | |
-CGAP_EST_QUARTILE | 80% | **>1000**
-CGAP_SAGE_QUARTILE | 79% | **203**
-GNF_U133A_QUARTILE | 80% | **41**
-PIR_TISSUE_SPECIFICITY | 32% | **2**
-UNIGENE_EST_QUARTILE | 86% | **50**
-UP_TISSUE | 96% | **33**
+Category | %genes | hits | %genes | hits
+:--------|-------:|-----:|-------:|-----:
+**Disease** ||||
+GENETIC_ASSOCIATION_DB_DISEASE | 12% | None | 14% | None
+GENETIC_ASSOCIATION_DB_DISEASE_CLASS | 12% | None | 14% | **1**
+OMIM | 12% | None | 18% | None
+**Functional categories** ||||
+COG_ONTOLOGY | 11% | None | 13% | **3**
+PIR_SEQ_FEATURE | 6% | None | 8% | **5**
+SP_COMMENT_TYPE | 92% | **8** | 96% | **14**
+SP_PIR_KEYWORDS | 95% | **9** | 98% | **52**
+UP_SEQ_FEATURE | 95% | **6** | 98% | **30**
+**Gene ontology** ||||
+GOTERM_BP_FAT | 67% | **3** | 75% | **86**
+GOTERM_CC_FAT | 59% | **8** | 58% | **66**
+GOTERM_MF_FAT | 65% | **6** | 71% | **39**
+PANTHER_BP_ALL | 60% | **2** | 67% | **20**
+PANTHER_MF_ALL | 63% | **4** | 68% | **20**
+**General annotation** ||||
+CHROMOSOME | 97% | **5** | 99% | **9**
+CYTOBAND | 97% | **29** | 98% | **1**
+ENTREZ_GENE_SUMMARY | 46% | None | 52% | None
+HOMOLOGOUS_GENE | 93% | None | 98% | None
+OFFICIAL_GENE_SYMBOL | 98% | None | 99% | None
+PIR_SUMMARY | 49% | None | 54% | None
+SP_COMMENT | 89% | **1** | 95% | **10**
+**Literature** ||||
+GENERIF_SUMMARY | 57% | None | 71% | None
+HIV_INTERACTION_PUBMED_ID | 6% | None | 10% | None  
+PUBMED_ID | 97% | **35** | 98% | **103**
+**Main Accessions** ||||
+ENSEMBL_GENE_ID | 100% | None | 100% | None
+ENTREZ_GENE_ID | 98% | None | 99% | None
+**Pathways** ||||
+BBID | 2% | None | 2% | None
+BIOCARTA | 6% | None | 10% | None
+EC_NUMBER | 25% | None | 26% | **2**
+KEGG_PATHWAY | 24% | **1** | 28% | **7**
+PANTHER_PATHWAY | 13% | None | 16% | **4**
+REACTOME_PATHWAY | 16% | **1** | 21% | **2**
+**Protein Domains** ||||
+BLOCKS | 48% | **1** | 51% | None
+COG_NAME | 11% | None | 13% | None
+INTERPRO | 84% | **3** | 90% | **18**
+PANTHER_FAMILY | 84% | None | 92% | None
+PANTHER_SUBFAMILY | 58% | None | 63% | None
+PFAM | 83% | **4** | 88% | **3**
+PIR_SUPERFAMILY | 32% | None | 36% | None
+PRINTS | 19% | None | 20% | **1**
+PRODOM | 17% | None | 14% | **2**
+PROFILE | 47% | **3** | 50% | **7**
+PROSITE | 57% | **6** | 61% | **20**
+SCOP_CLASS | 7% | None | 11% | None
+SCOP_FAMILY | 7% | None | 11% | None
+SCOP_FOLD | 7% | None | 11% | None
+SCOP_SUPERFAMILY | 7% | None | 11% | None
+SMART | 46% | **1** | 50% | **5**
+SSF | 22% | None | 22% | **1**
+TIGRFAMS | 9% | None | 9% | None
+**Protein Interaction** ||||
+BIND | 25% | None | 37% | None
+DIP | 6% | None | 10% | None
+HIV_INTERACTION | 6% | None | 10% | None
+HIV_INTERACTION_CATEGORY | 6% | None | 10% | None
+MINT | 33% | None | 40% | None
+NCICB_CAPATHWAY_INTERACTION | 9% | None | 15% | None
+REACTOME_INTERACTION | 12% | None | 17% | **79**
+UCSC_TFBS | 95% | **106** | 98% | **97**
+**Tissue expression** ||||
+CGAP_EST_QUARTILE | 77% | **301** | 80% | **>1000**
+CGAP_SAGE_QUARTILE | 76% | **223** | 79% | **203**
+GNF_U133A_QUARTILE | 70% | **20** | 80% | **41**
+PIR_TISSUE_SPECIFICITY | 29% | None | 32% | **2**
+UNIGENE_EST_QUARTILE | 81% | **48** | 86% | **50**
+UP_TISSUE | 93% | **9** | 96% | **33**
 
 * Here are some comments on the statistical figures presented by DAVID: http://www.nature.com/nprot/journal/v4/n1/fig_tab/nprot.2008.211_T2.html
 
