@@ -1,3 +1,23 @@
+### 17 Mar 2015
+* Going through each of the databases in DAVID for the A431 cell line (the largest set) and list if there are any significant hits using FDR of 1%
+* High in cyto A431 (1870 gene ids found out of 2384):
+  * Disease
+    * GENETIC_ASSOCIATION_DB_DISEASE (12% hit): None
+    * GENETIC_ASSOCIATION_DB_DISEASE_CLASS (12% hit): None
+    * OMIM (12% hit): None
+  * Functional categories
+    * COG_ONTOLOGY (11% hit): None
+    * PIR_SEQ_FEATURE (6% hit): None
+    * SP_COMMENT_TYPE (92% hit): **3 hits**
+    * SP_PIR_KEYWORDS (95% hit): **7 hits**
+    * UP_SEQ_FEATURE (95% hit): **5 hits**
+  * Gene ontology
+    * GOTERM_BP_FAT (67% hit): **3 hits**
+    * GOTERM_CC_FAT (59% hit): **5 hits**
+    * GOTERM_MF_FAT (65% hit): **5 hits**
+    * PANTHER_BP_ALL (60% hit): None
+    * PANTHER_MF_ALL (63% hit): **3 hits**
+
 ### 16 Mar 2015
 * The results with the new flag for HT-seq greatly improves the results with 2000-5000 DE genes per cell line.
 * Summary DE genes, higher in total at FDR 1%:
