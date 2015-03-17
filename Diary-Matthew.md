@@ -1,5 +1,5 @@
 ### 17 Mar 2015
-* Going through each of the databases in DAVID for the A431 cell line (the largest set) and list if there are any significant hits using FDR of 1%
+* Going through each of the databases in DAVID for the A431 cell line (the largest set) and list if there are any significant hits using a Benjamini-FDR cutoff of 1%
 * High in cyto A431 (1870 gene ids found out of 2384):
 
 Category | %genes | hits
@@ -11,18 +11,18 @@ OMIM | 12% | None
 **Functional categories** ||
 COG_ONTOLOGY | 11% | None
 PIR_SEQ_FEATURE | 6% | None
-SP_COMMENT_TYPE | 92% | **3**
-SP_PIR_KEYWORDS | 95% | **7**
-UP_SEQ_FEATURE | 95% | **5**
+SP_COMMENT_TYPE | 92% | **8**
+SP_PIR_KEYWORDS | 95% | **9**
+UP_SEQ_FEATURE | 95% | **6**
 **Gene ontology** | |
 GOTERM_BP_FAT | 67% | **3**
-GOTERM_CC_FAT | 59% | **5**
-GOTERM_MF_FAT | 65% | **5**
-PANTHER_BP_ALL | 60% | None
-PANTHER_MF_ALL | 63% | **3**
+GOTERM_CC_FAT | 59% | **8**
+GOTERM_MF_FAT | 65% | **6**
+PANTHER_BP_ALL | 60% | **2**
+PANTHER_MF_ALL | 63% | **4**
 **General annotation** | |
 CHROMOSOME | 97% | **5**
-CYTOBAND | 97% | **~20**
+CYTOBAND | 97% | **29**
 ENTREZ_GENE_SUMMARY | 46% | None
 HOMOLOGOUS_GENE | 93% | None
 OFFICIAL_GENE_SYMBOL | 98% | None
@@ -31,7 +31,7 @@ SP_COMMENT | 89% | **1**
 **Literature** | |
 GENERIF_SUMMARY | 57% | None
 HIV_INTERACTION_PUBMED_ID | 6% | None  	
-PUBMED_ID | 97% | **~40**
+PUBMED_ID | 97% | **35**
 **Main Accessions** | |
 ENSEMBL_GENE_ID | 100% | None
 ENTREZ_GENE_ID | 98% | None
@@ -41,19 +41,19 @@ BIOCARTA | 6% | None
 EC_NUMBER | 25% | None
 KEGG_PATHWAY | 24% | **1**
 PANTHER_PATHWAY | 13% | None
-REACTOME_PATHWAY | 16% | None
+REACTOME_PATHWAY | 16% | **1**
 **Protein Domains** | |
 BLOCKS | 48% | **1**
 COG_NAME | 11% | None
 INTERPRO | 84% | **3**
 PANTHER_FAMILY | 84% | None
 PANTHER_SUBFAMILY | 58% | None
-PFAM | 83% | **1**
+PFAM | 83% | **4**
 PIR_SUPERFAMILY | 32% | None
 PRINTS | 19% | None
 PRODOM | 17% | None
-PROFILE | 47% | None
-PROSITE | 57% | **1**
+PROFILE | 47% | **3**
+PROSITE | 57% | **6**
 SCOP_CLASS | 7% | None
 SCOP_FAMILY | 7% | None
 SCOP_FOLD | 7% | None
@@ -69,14 +69,14 @@ HIV_INTERACTION_CATEGORY | 6% | None
 MINT | 33% | None
 NCICB_CAPATHWAY_INTERACTION | 9% | None
 REACTOME_INTERACTION | 12% | None
-UCSC_TFBS | 95% | **~80**
+UCSC_TFBS | 95% | **106**
 **Tissue expression** | |
-CGAP_EST_QUARTILE | 77% | **~100**
-CGAP_SAGE_QUARTILE | 76% | **~100**
-GNF_U133A_QUARTILE | 70% | **~20**
+CGAP_EST_QUARTILE | 77% | **301**
+CGAP_SAGE_QUARTILE | 76% | **223**
+GNF_U133A_QUARTILE | 70% | **20**
 PIR_TISSUE_SPECIFICITY | 29% | None
-UNIGENE_EST_QUARTILE | 81% | **~30**
-UP_TISSUE | 93% | **7**
+UNIGENE_EST_QUARTILE | 81% | **48**
+UP_TISSUE | 93% | **9**
 
 * High in total A431 (2647 gene ids found out of 2778):
 
@@ -90,8 +90,8 @@ OMIM | 18% | None
 COG_ONTOLOGY | 13% | **3**
 PIR_SEQ_FEATURE | 8% | **5**
 SP_COMMENT_TYPE | 96% | **14**
-SP_PIR_KEYWORDS | 98% | **~40**
-UP_SEQ_FEATURE | 98% | **~30**
+SP_PIR_KEYWORDS | 98% | **52**
+UP_SEQ_FEATURE | 98% | **30**
 **Gene ontology** | |
 GOTERM_BP_FAT | 75% | **86**
 GOTERM_CC_FAT | 58% | **66**
