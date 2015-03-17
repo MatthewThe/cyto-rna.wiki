@@ -5,8 +5,8 @@
 Category | %genes | hits | %genes | hits
 :--------|-------:|-----:|-------:|-----:
 **Disease** ||||
-GENETIC_ASSOCIATION_DB_DISEASE | 12% | None | 14% | None
-GENETIC_ASSOCIATION_DB_DISEASE_C | 12% | None | 14% | **1**
+GENETIC_..._DISEASE | 12% | None | 14% | None
+GENETIC_..._DISEASE_CLASS | 12% | None | 14% | **1**
 OMIM | 12% | None | 18% | None
 **Functional categories** ||||
 COG_ONTOLOGY | 11% | None | 13% | **3**
