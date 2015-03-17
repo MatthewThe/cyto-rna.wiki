@@ -78,6 +78,8 @@ PIR_TISSUE_SPECIFICITY | 29% | None
 UNIGENE_EST_QUARTILE | 81% | **~30**
 UP_TISSUE | 93% | **7**
 
+* Here are some comments on the statistical figures presented by DAVID: http://www.nature.com/nprot/journal/v4/n1/fig_tab/nprot.2008.211_T2.html
+
 ### 16 Mar 2015
 * The results with the new flag for HT-seq greatly improves the results with 2000-5000 DE genes per cell line.
 * Summary DE genes, higher in total at FDR 1%:
