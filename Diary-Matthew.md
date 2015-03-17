@@ -71,13 +71,12 @@ NCICB_CAPATHWAY_INTERACTION | 9% | None
 REACTOME_INTERACTION | 12% | None
 UCSC_TFBS | 95% | **~80**
 **Tissue expression** | |
-CGAP_EST_QUARTILE | 77% |
-CGAP_SAGE_QUARTILE | 76% |
-GNF_U133A_QUARTILE | 70% |
-PIR_TISSUE_SPECIFICITY | 29% |
-UNIGENE_EST_QUARTILE | 81% |
-UP_TISSUE | 93% |
-
+CGAP_EST_QUARTILE | 77% | **~100**
+CGAP_SAGE_QUARTILE | 76% | **~100**
+GNF_U133A_QUARTILE | 70% | **~20**
+PIR_TISSUE_SPECIFICITY | 29% | None
+UNIGENE_EST_QUARTILE | 81% | **~30**
+UP_TISSUE | 93% | **7**
 
 ### 16 Mar 2015
 * The results with the new flag for HT-seq greatly improves the results with 2000-5000 DE genes per cell line.
