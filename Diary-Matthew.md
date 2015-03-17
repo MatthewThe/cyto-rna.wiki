@@ -89,6 +89,55 @@ UP_TISSUE | 93% | **9** | 96% | **33**
   6. [WD40 repeat](http://en.wikipedia.org/wiki/WD40_repeat); enrichment score: 3.64
   7. [Zinc/metal binding](http://en.wikipedia.org/wiki/Zinc_finger); enrichment score: 3.37
   8. [Ribosome, translational elongation](http://en.wikipedia.org/wiki/Translation_%28biology%29); enrichment score: 3.16
+* For higher expression in total, the following clusters appear:
+  1. nucleotide/nucleoside/atp binding; enrichment score: 22.97
+  2. organelle/nuclear lumen, nucleoplasm, nucleolus; enrichment score: 20.84
+  3. non-membrane bounded organelle, cytoskeleton; enrichment score: 19.79
+  4. catabolic processes; enrichment score: 18.41
+  5. cell cycle/division, mitosis; enrichment score: 18.32
+  6. protein transport/localization; enrichment score: 16.3
+  7. endoplasmatic reticulum; enrichment score: 13.61
+  8. cytoskeleton, centrosome, microtubule cytoskeleton/organizing center; enrichment score: 13
+  9. DNA damage/repair; enrichment score: 11.85
+  10. chromosome, chromatin; enrichment score: 11.35
+  11. kinetochore, condensed chromosome; enrichment score: 10.86
+  12. protein modification by conjugation, protein ubiquitination; enrichment score: 9.42
+  13. Metabolic processes, [tranferase](http://en.wikipedia.org/wiki/Transferase), [kinases](http://en.wikipedia.org/wiki/Kinase)/phophorylation, nucleotide/[nucleoside](http://en.wikipedia.org/wiki/Nucleoside) binding; enrichment score: 7.95
+  14. ubl conjugation, isopeptide bond, cross link Lys-Gly; enrichment score: 7.54
+  15. endoplasmatic reticulum membrane, nuclear envelope; enrichment score: 7.16
+  16. [helicase](http://en.wikipedia.org/wiki/Helicase); enrichment score: 6.48
+  17. chromosome/sister chromatid segregation; enrichment score: 6.19
+  18. (cytoplasmic) vesicle; enrichment score: 6.02
+  19. nuclear envelope/port, RNA transport/localization, translocation; enrichment score: 5.54
+  20. vesicle mediated transport, membrane organization/invagination, endocytosis; enrichment score: 5.52
+  21. interphase/G1-S transition of mitotic cell cycle; enrichment score: 5.33
+  22. DNA replication; enrichment score: 5.27
+  23. protein/macromolecular complex biogenesis/assembly; enrichment score: 5.25
+  24. chromosome/chromatin organization; enrichment score: 5.09
+  25. WD40 repeat; enrichment score: 5.07
+  26. [HECT domain](http://en.wikipedia.org/wiki/HECT_domain); enrichment score: 5.03
+  27. Endoplasmatic reticulum targeting sequence/lumen; enrichment score: 5.02
+  28. regulation of microtubule/organelle/centrosome; enrichment score: 4.86
+  29. protein targeting/localization, nuclear transport; enrichment score: 4.78
+  30. protein folding, unfolded protein binding, chaperone; enrichment score: 4.62
+  31. flexible hinge; enrichment score: 4.56
+  32. (actin) cytoskeleton organization; enrichment score: 4.5
+  33. actin binding, cytoskeletal binding; enrichment score: 4.35
+  34. GTP binding, GTPase activity/binding; enrichment score: 4.2
+  35. Tetratricopeptide region; enrichment score: 4.13
+  36. Zinc-finger PHD-type; enrichment score: 4.1
+  37. (m)RNA processing; enrichment score: 4.09
+  38. ubiquitin; enrichment score: 3.99
+  39. apicolateral plasma membrane, cell-cell junction; enrichment score: 3.78
+  40. phosphoinositide/phospholipid binding, PX domain; enrichment score: 3.78
+  41. HEAT 1/2/3/4/5 repeat; enrichment score: 3.71
+  42. GTPase activator/regulator activity; enrichment score: 3.57
+  43. signaling pathways; enrichment score: 3.46
+  44. translation (initiation) factor activity;  enrichment score: 3.43
+  45. centrosome organization/cycle; enrichment score: 3.42
+  46. BRCT domains; enrichment score: 3.3
+  47. CH domains; enrichment score: 3.29
+  48. isotope switching, somatic recombination/diversification of immunoglobins during immune response;  enrichment score: 3.22
 
 ### 16 Mar 2015
 * The results with the new flag for HT-seq greatly improves the results with 2000-5000 DE genes per cell line.
