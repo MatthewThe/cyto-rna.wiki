@@ -78,6 +78,84 @@ PIR_TISSUE_SPECIFICITY | 29% | None
 UNIGENE_EST_QUARTILE | 81% | **~30**
 UP_TISSUE | 93% | **7**
 
+* High in total A431 (2647 gene ids found out of 2778):
+
+Category | %genes | hits
+:--------|-------:|-----:
+**Disease** ||
+GENETIC_ASSOCIATION_DB_DISEASE | 14% | None
+GENETIC_ASSOCIATION_DB_DISEASE_CLASS | 14% | None
+OMIM | 18% | None
+**Functional categories** ||
+COG_ONTOLOGY | 13% | None
+PIR_SEQ_FEATURE | 8% | None
+SP_COMMENT_TYPE | 96% | **3**
+SP_PIR_KEYWORDS | 98% | **7**
+UP_SEQ_FEATURE | 98% | **5**
+**Gene ontology** | |
+GOTERM_BP_FAT | 75% | **3**
+GOTERM_CC_FAT | 58% | **5**
+GOTERM_MF_FAT | 71% | **5**
+PANTHER_BP_ALL | 67% | None
+PANTHER_MF_ALL | 68% | **3**
+**General annotation** | |
+CHROMOSOME | 99% | **5**
+CYTOBAND | 98% | **~20**
+ENTREZ_GENE_SUMMARY | 52% | None
+HOMOLOGOUS_GENE | 98% | None
+OFFICIAL_GENE_SYMBOL | 99% | None
+PIR_SUMMARY | 54% | None
+SP_COMMENT | 95% | **1**
+**Literature** | |
+GENERIF_SUMMARY | 71% | None
+HIV_INTERACTION_PUBMED_ID | 10% | None  	
+PUBMED_ID | 98% | **~40**
+**Main Accessions** | |
+ENSEMBL_GENE_ID | 100% | None
+ENTREZ_GENE_ID | 99% | None
+**Pathways** | |
+BBID | 2% | None
+BIOCARTA | 10% | None
+EC_NUMBER | 26% | None
+KEGG_PATHWAY | 28% | **1**
+PANTHER_PATHWAY | 16% | None
+REACTOME_PATHWAY | 21% | None
+**Protein Domains** | |
+BLOCKS | 51% | **1**
+COG_NAME | 13% | None
+INTERPRO | 90% | **3**
+PANTHER_FAMILY | 92% | None
+PANTHER_SUBFAMILY | 63% | None
+PFAM | 88% | **1**
+PIR_SUPERFAMILY | 36% | None
+PRINTS | 20% | None
+PRODOM | 14% | None
+PROFILE | 50% | None
+PROSITE | 61% | **1**
+SCOP_CLASS | 11% | None
+SCOP_FAMILY | 11% | None
+SCOP_FOLD | 11% | None
+SCOP_SUPERFAMILY | 11% | None
+SMART | 50% | **1**
+SSF | 22% | None
+TIGRFAMS | 9% | None
+**Protein Interaction** | |
+BIND | 37% | None
+DIP | 10% | None
+HIV_INTERACTION | 10% | None
+HIV_INTERACTION_CATEGORY | 10% | None
+MINT | 40% | None
+NCICB_CAPATHWAY_INTERACTION | 15% | None
+REACTOME_INTERACTION | 17% | None
+UCSC_TFBS | 98% | **~80**
+**Tissue expression** | |
+CGAP_EST_QUARTILE | 80% | **~100**
+CGAP_SAGE_QUARTILE | 79% | **~100**
+GNF_U133A_QUARTILE | 80% | **~20**
+PIR_TISSUE_SPECIFICITY | 32% | None
+UNIGENE_EST_QUARTILE | 86% | **~30**
+UP_TISSUE | 96% | **7**
+
 * Here are some comments on the statistical figures presented by DAVID: http://www.nature.com/nprot/journal/v4/n1/fig_tab/nprot.2008.211_T2.html
 
 ### 16 Mar 2015
