@@ -84,32 +84,32 @@ Category | %genes | hits
 :--------|-------:|-----:
 **Disease** ||
 GENETIC_ASSOCIATION_DB_DISEASE | 14% | None
-GENETIC_ASSOCIATION_DB_DISEASE_CLASS | 14% | None
+GENETIC_ASSOCIATION_DB_DISEASE_CLASS | 14% | **1**
 OMIM | 18% | None
 **Functional categories** ||
-COG_ONTOLOGY | 13% | None
-PIR_SEQ_FEATURE | 8% | None
-SP_COMMENT_TYPE | 96% | **3**
-SP_PIR_KEYWORDS | 98% | **7**
-UP_SEQ_FEATURE | 98% | **5**
+COG_ONTOLOGY | 13% | **3**
+PIR_SEQ_FEATURE | 8% | **5**
+SP_COMMENT_TYPE | 96% | **14**
+SP_PIR_KEYWORDS | 98% | **~40**
+UP_SEQ_FEATURE | 98% | **~30**
 **Gene ontology** | |
-GOTERM_BP_FAT | 75% | **3**
-GOTERM_CC_FAT | 58% | **5**
-GOTERM_MF_FAT | 71% | **5**
-PANTHER_BP_ALL | 67% | None
-PANTHER_MF_ALL | 68% | **3**
+GOTERM_BP_FAT | 75% | **86**
+GOTERM_CC_FAT | 58% | **66**
+GOTERM_MF_FAT | 71% | **39**
+PANTHER_BP_ALL | 67% | **20**
+PANTHER_MF_ALL | 68% | **20**
 **General annotation** | |
-CHROMOSOME | 99% | **5**
-CYTOBAND | 98% | **~20**
+CHROMOSOME | 99% | **9**
+CYTOBAND | 98% | **1**
 ENTREZ_GENE_SUMMARY | 52% | None
 HOMOLOGOUS_GENE | 98% | None
 OFFICIAL_GENE_SYMBOL | 99% | None
 PIR_SUMMARY | 54% | None
-SP_COMMENT | 95% | **1**
+SP_COMMENT | 95% | **10**
 **Literature** | |
 GENERIF_SUMMARY | 71% | None
 HIV_INTERACTION_PUBMED_ID | 10% | None  	
-PUBMED_ID | 98% | **~40**
+PUBMED_ID | 98% | **103**
 **Main Accessions** | |
 ENSEMBL_GENE_ID | 100% | None
 ENTREZ_GENE_ID | 99% | None
