@@ -2,7 +2,7 @@
 * Going through each of the databases in DAVID for the A431 cell line (the largest set) and list if there are any significant hits using a Benjamini-FDR cutoff of 1%
 * High in cyto A431 (1870 gene ids found out of 2384):
 
-Category | %genes | hits | %genes | hits
+Category | %genes high cyto | hits high cyto | %genes high total | hits high total
 :--------|-------:|-----:|-------:|-----:
 **Disease** ||||
 GENETIC_..._DISEASE | 12% | None | 14% | None
