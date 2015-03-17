@@ -79,6 +79,16 @@ UNIGENE_EST_QUARTILE | 81% | **48** | 86% | **50**
 UP_TISSUE | 93% | **9** | 96% | **33**
 
 * Here are some comments on the statistical figures presented by DAVID: http://www.nature.com/nprot/journal/v4/n1/fig_tab/nprot.2008.211_T2.html
+* I used the Functional Annotation Clustering on the default categories with an EASE threshold of 0.001. Unfortunately we cannot threshold on FDR values, but 0.1% p-value comes somewhat in the neighborhood of 1% FDR for most terms.
+* For higher expression in cyto, the following clusters appear:
+  1. [Mitochondrion](http://en.wikipedia.org/wiki/Mitochondrion)/Organelle (membrane); enrichment score: 5.44
+  2. Metabolic processes, [tranferase](http://en.wikipedia.org/wiki/Transferase), [kinases](http://en.wikipedia.org/wiki/Kinase)/phophorylation, nucleotide/[nucleoside](http://en.wikipedia.org/wiki/Nucleoside) binding; enrichment score: 4.95
+  3. [GTPase regulator activity](http://en.wikipedia.org/wiki/GTPase-activating_protein), [Pleckstrin homology](http://en.wikipedia.org/wiki/Pleckstrin_homology_domain); enrichment score: 4.86
+  4. DNA metabolic process/repair; enrichment score: 3.98
+  5. DNA modification/[catabolic process](http://en.wikipedia.org/wiki/Catabolism); enrichment score: 3.77
+  6. [WD40 repeat](http://en.wikipedia.org/wiki/WD40_repeat); enrichment score: 3.64
+  7. [Zinc/metal binding](http://en.wikipedia.org/wiki/Zinc_finger); enrichment score: 3.37
+  8. [Ribosome, translational elongation](http://en.wikipedia.org/wiki/Translation_%28biology%29); enrichment score: 3.16
 
 ### 16 Mar 2015
 * The results with the new flag for HT-seq greatly improves the results with 2000-5000 DE genes per cell line.
