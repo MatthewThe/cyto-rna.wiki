@@ -9,6 +9,7 @@
   * We will meet up on hangouts at 6 again to discuss how to finish the poster. We can meet on hangouts tomorrow as well to prepare for the presentation.
 * Circular bar chart of the chromosomes done:
 <br /><img src="https://raw.githubusercontent.com/MatthewThe/cyto-rna/master/results/150318_DAVID_chromosome_stats/chromosome_plot_circle.png" />
+* Possible figure text: "Genes on chromosomes 11, 16, 17, 19 and 22 are enriched in cytoplasmic-RNA and on chromosomes 2, 3, 4, 5 and 12 in total-RNA (1% FDR threshold)"
 
 ### 17 Mar 2015
 * Going through each of the databases in DAVID for the A431 cell line (the largest set) and list if there are any significant hits using a Benjamini-FDR cutoff of 1%
