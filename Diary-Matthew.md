@@ -12,12 +12,16 @@
 * Possible figure text: "Genes on chromosomes 11, 16, 17, 19 and 22 are enriched in cytoplasmic-RNA and on chromosomes 2, 3, 4, 5 and 12 in total-RNA (1% FDR threshold)"
 * Bar plot for the category cell cycle:
 <br /><img src="https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/Cell_cycle_plot_double.png" />
+* Figure text: "Localization of chromosomes in the nucleus results in higher expressed genes concerning the cell cycle and chromosomes."
 * Bar plot for the category proteins:
 <br /><img src="https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/Proteins_plot_double.png" />
+* Figure text: ???
 * Bar plot for the category organelles:
 <br /><img src="https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/Organelles_plot_double.png" />
+* Figure text: "Surprising higher expression of genes related to ER and cytoskeleton in total RNA, might indicate that regulation takes place from nucleus. Respiration genes higher expressed in cytoplasmic RNA due to mitochondria localization"
 * Bar plot for the category DNA/RNA binding:
 <br /><img src="https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/DNA_RNA_binding_plot_double.png" />
+* Figure text: "DNA related genes for repair (incl. BRCT) and binding (incl. zinc fingers) higher expressed in total RNA due to localization of DNA in nucleus. In cytoplasm, protein assembly genes (WD40 repeats) are higher expressed, a process usually taking place outside the nucleus. Surprising higher expression of Zinc fingers and DNA repair in cytoplasmic RNA and WD40 repeats in total RNA."
 
 ### 17 Mar 2015
 * Going through each of the databases in DAVID for the A431 cell line (the largest set) and list if there are any significant hits using a Benjamini-FDR cutoff of 1%
