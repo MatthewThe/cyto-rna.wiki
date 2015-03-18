@@ -1,3 +1,15 @@
+### 18 Mar 2015
+* Working on poster in Nymble
+  * Flowchart might take too much space
+  * Bar plot of chromosomes, we need a background distribution to show the significance.
+<br /><img src="https://raw.githubusercontent.com/MatthewThe/cyto-rna/master/results/150318_DAVID_chromosome_stats/chromosome_plot.png" />
+  * Background distribution could be grabbed from the Ensembl genome browser, though labour intensive..
+  * We are using the functional annotation clustering results and group the clusters by themselves into 4 categories. We can produce bar plots with the enrichment scores on the y-axis.
+  * Do we have too many plots? Changing the chromosome plot to a circular bar plot (rose plot) for some variation.
+  * We will meet up on hangouts at 6 again to discuss how to finish the poster. We can meet on hangouts tomorrow as well to prepare for the presentation.
+* Circular bar chart of the chromosomes done:
+<br /><img src="https://raw.githubusercontent.com/MatthewThe/cyto-rna/master/results/150318_DAVID_chromosome_stats/chromosome_plot_circle.png" />
+
 ### 17 Mar 2015
 * Going through each of the databases in DAVID for the A431 cell line (the largest set) and list if there are any significant hits using a Benjamini-FDR cutoff of 1%
 * High in cyto A431 (1870 gene ids found out of 2384):
@@ -138,6 +150,11 @@ UP_TISSUE | 93% | **9** | 96% | **33**
   46. BRCT domains; enrichment score: 3.3
   47. CH domains; enrichment score: 3.29
   48. isotope switching, somatic recombination/diversification of immunoglobins during immune response;  enrichment score: 3.22
+* Meeting at Albanova:
+  * Poster outline and template are made
+  * Matilda will generate more DAVID statistics similar to those above
+  * Sauvagya will make a Venn diagram of the DE and non-DE genes
+  * I will make a flowchart of the data processing
 
 ### 16 Mar 2015
 * The results with the new flag for HT-seq greatly improves the results with 2000-5000 DE genes per cell line.
