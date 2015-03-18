@@ -15,7 +15,7 @@
 * Figure text: "Localization of chromosomes in the nucleus results in higher expressed genes concerning the cell cycle and chromosomes."
 * Bar plot for the category proteins:
 <br /><img src="https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/Proteins_plot_double.png" />
-* Figure text: ???
+* Figure text: "Metabolic and cell signaling processes (P-loop, GTP binding, GTPase and kinase) and protein regulating genes are higher expressed in total RNA, possibly indicating that cell regulation takes place from nucleus. Helicases, also highly expressed in total RNA, split DNA strands located in the nucleus. The ambiguous results for kinase and GTPase activity between total and cytoplasmic RNA could use further investigation."
 * Bar plot for the category organelles:
 <br /><img src="https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/Organelles_plot_double.png" />
 * Figure text: "Surprising higher expression of genes related to ER and cytoskeleton in total RNA, might indicate that regulation takes place from nucleus. Respiration genes higher expressed in cytoplasmic RNA due to mitochondria localization"
