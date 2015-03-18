@@ -14,9 +14,9 @@
 <br /><img src="https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/Cell_cycle_plot_double.png" />
 * Bar plot for the category proteins:
 <br /><img src="https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/Proteins_plot_double.png" />
-* Bar plot for the category cell cycle:
+* Bar plot for the category organelles:
 <br /><img src="https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/Organelles_plot_double.png" />
-* Bar plot for the category cell cycle:
+* Bar plot for the category DNA/RNA binding:
 <br /><img src="https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/DNA_RNA_binding_plot_double.png" />
 
 ### 17 Mar 2015
