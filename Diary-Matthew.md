@@ -10,6 +10,14 @@
 * Circular bar chart of the chromosomes done:
 <br /><img src="https://raw.githubusercontent.com/MatthewThe/cyto-rna/master/results/150318_DAVID_chromosome_stats/chromosome_plot_circle.png" />
 * Possible figure text: "Genes on chromosomes 11, 16, 17, 19 and 22 are enriched in cytoplasmic-RNA and on chromosomes 2, 3, 4, 5 and 12 in total-RNA (1% FDR threshold)"
+* Bar plot for the category cell cycle:
+<br /><img src="https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/Cell_cycle_plot_double.png" />
+* Bar plot for the category proteins:
+<br /><img src="https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/Proteins_plot_double.png" />
+* Bar plot for the category cell cycle:
+<br /><img src="https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/Organelles_plot_double.png" />
+* Bar plot for the category cell cycle:
+<br /><img src="https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/DNA_RNA_binding_plot_double.png" />
 
 ### 17 Mar 2015
 * Going through each of the databases in DAVID for the A431 cell line (the largest set) and list if there are any significant hits using a Benjamini-FDR cutoff of 1%
