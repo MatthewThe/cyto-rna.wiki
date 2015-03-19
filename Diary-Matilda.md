@@ -55,11 +55,25 @@ Number of differentially expressed genes (total vs. cyto) in A431:
 
 This was deemed to be more accurate since the numbers correlated better with the reference article.
 
-Conclusions: Finally we needed to present our results somehow and interpret them. That was done mostly during this week.  Matthew had found some internet based tools, such as DAVID, that we could use to evaluate the function of the detected DE genes in the tissues.
+Conclusions: Finally we needed to present our results somehow and interpret them. That was done mostly during this week.  Matthew had found some internet based tools, such as DAVID, that we could use to evaluate the function of the detected DE genes in the tissues. He also, briefly, interpreted the results from the first htseq analysis. Some plots illustrating those results can be found in his diary, but I will not mention them further here since we deemed the results from the second htseq experiment better.
 
 The ENSEMBLIDs of the DE genes detected at an FDR level of 1% in each of the samples (both total and cyto) were submitted to DAVID. We decided to look on the functional annotation clustering of the gene ontology for characterization of function of the DE genes. The clustering results were filtered with an enrichment threshold of 0.001. The annotation clusters obtained were named according to function and the enrichment score (based on the p-values and the counts) were used to create appropriate plots illustrating the DE.
 
 ![](https://raw.githubusercontent.com/MatthewThe/cyto-rna/master/results/150318_DAVID_chromosome_stats/Cell_cycle_plot_double.png)
+
+![](https://raw.githubusercontent.com/MatthewThe/cyto-rna/master/results/150318_DAVID_chromosome_stats/DNA_RNA_binding_plot_double.png)
+
+https://raw.githubusercontent.com/MatthewThe/cyto-rna/master/results/150318_DAVID_chromosome_stats/Organelles_plot_double.png
+
+![](https://raw.githubusercontent.com/MatthewThe/cyto-rna/master/results/150318_DAVID_chromosome_stats/Proteins_plot_double.png)
+
+The four plots above shows genes in the mentioned clusters with a higher expression in each cell department (total or cyto). 
+
+![](https://raw.githubusercontent.com/MatthewThe/cyto-rna/master/results/150318_DAVID_chromosome_stats/chromosome_plot_circle.png)
+
+Some chromosomes contain more DE genes than others as can be seen in the figure above. 
+
+These are the figure we have on our poster together with a flowchart showing the project outline. And now I think I am ready for the presentation tomorrow (:
 
 **14 March**
 
