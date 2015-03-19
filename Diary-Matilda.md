@@ -1,3 +1,60 @@
+**19 March**
+
+### Comparison of total and cytoplasmic RNA expression in three human cell lines
+
+_— Summary of the project_
+
+**Aim: **The aim of this project was to look on the differences in gene expression between RNA expressed in the cytoplasm and in the entire cell of three different cell lines. By comparing the expression in the two compartments we tried to classify the differences in expression between the nucleus and the cytoplasm.
+
+**Data: **The data used for this project came from Illumina HiSeq2000 single-end sequence reads from the three human cell lines U2OS (bone cells), A431 (skin cells) and U251 (brain). In total we had 24 samples, 12 samples from the cytoplasm of which 4 came from each cell line, and 12 samples from the total RNA of which 4 came from each cell line. The data was found on Uppmax in this directory: /proj/g2015009/cytoplasm/
+
+Project outline
+The work process of the project was divided into six different steps:
+1. Quality trimming and sequence quality check
+2. Map trimmed data to reference genome
+3. Postmap filtering and quality metrics
+4. Expression quantification
+5. Differential expression analysis
+6. Visualization and interpretation of results
+
+During the first week of the project we set deadlines for each of the 6 steps and agreed on how to decide on what tools to use. We all did research on what tools were available for quality trimming/sequence quality check and genome mapping. Sauvagya and Matthew did a lot of research that they presented in their diaries and since I moved that same period I started my reading a little later than they did. Therefore I checked what papers they had read, and read the same ones. 
+
+Most of the papers I found that had a similar project outline that we did, used either TopHat or STAR for the genome mapping. After studying papers comparing the quality and speed of the top research hits we had it was found that STAR was much faster than the other mappers. Because of this, the project group decided that STAR was our first-hand choice.  When it came to the quality trimming and sequence quality check, the main tool we could find was FastQC. 
+
+We decided that Matthew was to perform the STAR alignment and Sauvagya was going to look on the sequence quality with FastQC. I was to look further into the features of STAR and to determine what to use for postmap filtering, quality metrics and expression quantification. 
+
+Sauvagya had difficulties with his access to Uppmax, which made the results of the FastQC analysis a bit late. Matthew finished the STAR mapping before FastQC was performed since we deemed that it was better to do something and have to redo it after if needed be, rather than do nothing while we waited for the FastQC results. 
+
+**STAR:** The most updated version of the human genome (GRCh38 from 2013) was used as reference for mapping. The STAR index with GENCODE 21 with GRCh38 was used. It was deemed that we did not have to create our own index since the STAR index used had all relevant features. 
+
+For all 24 tissue samples 86-91% of the reads were uniquely mapped with an average length of about 100 residues. For all samples, about 5% of the reads were ambiguous and about 4% of the reads were too short to map. 
+
+These results were considered good, which concluded the mapping part of the project. 
+
+**FastQC:** FastQC analysis was performed after STAR mapping. The graphs illustrating the results can be found in Sauvagyas diary. From this we concluded that the ends of the reads were of low quality and that the adapters were still attached to the sequences. However, after doing some more research on STAR, we concluded that STAR automatically takes care of this.
+
+Meanwhile Sauvagya ran the FastQC analysis I decided that HTSeq was the tool to use for expression quantification. Of the paper I read, this was the most frequently used tool, which was why I chose it. I also did some research on what tool to use to determine differential expression. DESeq was the most frequent one in this case and I suggested it to the rest of the group. Matthew decided to look into it further and I was to perform the HTSeq analysis and the DESeq analysis on the STAR data.
+
+**HTSeq and DEseq:** htseq-count was used for expression quantification with a strict intersection. The first htseq was performed with the same annotation file as the one used in lab 3 in this course. That however, is a rather old annotation file and gave very few differentially expressed genes (a couple hundred for each of the tissues at an FDR level of 1%). Since we had an article to compare our results with (Werne Solnestam, B. et al. Comparison of total and cytoplasmic mRNA reveals global regulation by nuclear retention and miRNAs  (2012) 13:574) and their number of DE genes differed rather much with ours, we decided to rerun the htseq analysis with a newer gtf file. This gave:
+
+Number of differentially expressed genes (total vs. cyto) in U2OS:
+*2007 FDR 1%
+*3367 FDR 5%
+*4316 FDR 10%
+
+Number of differentially expressed genes (total vs. cyto) in U251:
+*4034 FDR 1%
+*5866 FDR 5%
+*6994 FDR 10%
+
+Number of differentially expressed genes (total vs. cyto) in A431:
+*5162 FDR 1%
+*6858 FDR 5%
+*7919 FDR 10%
+
+This was deemed to be more accurate since the numbers correlated better with the reference article.
+
+
 **14 March**
 
 The DESeq analysis of the new htseq data is finished and can be found in /proj/g2015009/nobackup/cyto-rna/data/STAR/ on uppmax. The number of differentially expressed genes in the tissues for different FDR levels are presented below.
