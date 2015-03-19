@@ -4,9 +4,9 @@
 
 _— Summary of the project_
 
-**Aim: **The aim of this project was to look on the differences in gene expression between RNA expressed in the cytoplasm and in the entire cell of three different cell lines. By comparing the expression in the two compartments we tried to classify the differences in expression between the nucleus and the cytoplasm.
+**Aim:** The aim of this project was to look on the differences in gene expression between RNA expressed in the cytoplasm and in the entire cell of three different cell lines. By comparing the expression in the two compartments we tried to classify the differences in expression between the nucleus and the cytoplasm.
 
-**Data: **The data used for this project came from Illumina HiSeq2000 single-end sequence reads from the three human cell lines U2OS (bone cells), A431 (skin cells) and U251 (brain). In total we had 24 samples, 12 samples from the cytoplasm of which 4 came from each cell line, and 12 samples from the total RNA of which 4 came from each cell line. The data was found on Uppmax in this directory: /proj/g2015009/cytoplasm/
+**Data:** The data used for this project came from Illumina HiSeq2000 single-end sequence reads from the three human cell lines U2OS (bone cells), A431 (skin cells) and U251 (brain). In total we had 24 samples, 12 samples from the cytoplasm of which 4 came from each cell line, and 12 samples from the total RNA of which 4 came from each cell line. The data was found on Uppmax in this directory: /proj/g2015009/cytoplasm/
 
 Project outline
 The work process of the project was divided into six different steps:
