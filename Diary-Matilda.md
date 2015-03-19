@@ -55,6 +55,11 @@ Number of differentially expressed genes (total vs. cyto) in A431:
 
 This was deemed to be more accurate since the numbers correlated better with the reference article.
 
+Conclusions: Finally we needed to present our results somehow and interpret them. That was done mostly during this week.  Matthew had found some internet based tools, such as DAVID, that we could use to evaluate the function of the detected DE genes in the tissues.
+
+The ENSEMBLIDs of the DE genes detected at an FDR level of 1% in each of the samples (both total and cyto) were submitted to DAVID. We decided to look on the functional annotation clustering of the gene ontology for characterization of function of the DE genes. The clustering results were filtered with an enrichment threshold of 0.001. The annotation clusters obtained were named according to function and the enrichment score (based on the p-values and the counts) were used to create appropriate plots illustrating the DE.
+
+![](https://raw.githubusercontent.com/MatthewThe/cyto-rna/master/results/150318_DAVID_chromosome_stats/Cell_cycle_plot_double.png)
 
 **14 March**
 
