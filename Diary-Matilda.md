@@ -10,6 +10,7 @@ _— Summary of the project_
 
 Project outline
 The work process of the project was divided into six different steps:
+
 1. Quality trimming and sequence quality check
 2. Map trimmed data to reference genome
 3. Postmap filtering and quality metrics
