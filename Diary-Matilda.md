@@ -38,19 +38,19 @@ Meanwhile Sauvagya ran the FastQC analysis I decided that HTSeq was the tool to 
 **HTSeq and DEseq:** htseq-count was used for expression quantification with a strict intersection. The first htseq was performed with the same annotation file as the one used in lab 3 in this course. That however, is a rather old annotation file and gave very few differentially expressed genes (a couple hundred for each of the tissues at an FDR level of 1%). Since we had an article to compare our results with (Werne Solnestam, B. et al. Comparison of total and cytoplasmic mRNA reveals global regulation by nuclear retention and miRNAs  (2012) 13:574) and their number of DE genes differed rather much with ours, we decided to rerun the htseq analysis with a newer gtf file. This gave:
 
 Number of differentially expressed genes (total vs. cyto) in U2OS:
-*2007 FDR 1%
-*3367 FDR 5%
-*4316 FDR 10%
+* 2007 FDR 1%
+* 3367 FDR 5%
+* 4316 FDR 10%
 
 Number of differentially expressed genes (total vs. cyto) in U251:
-*4034 FDR 1%
-*5866 FDR 5%
-*6994 FDR 10%
+* 4034 FDR 1%
+* 5866 FDR 5%
+* 6994 FDR 10%
 
 Number of differentially expressed genes (total vs. cyto) in A431:
-*5162 FDR 1%
-*6858 FDR 5%
-*7919 FDR 10%
+* 5162 FDR 1%
+* 6858 FDR 5%
+* 7919 FDR 10%
 
 This was deemed to be more accurate since the numbers correlated better with the reference article.
 
