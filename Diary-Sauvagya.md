@@ -1,3 +1,9 @@
+**March 6,2015**
+
+-Matilda is trying to finish the work with the HTSeq, but it seems that she is facing some problem accessing UPPMAX, hopefully it will be sorted out soon.
+
+-The __Werne Solnestam et al. 2012 __ paper gives a good insight on differential expression and it is clear from the paper that DESeq is an essential tool for our progress on this project.
+
 
 **March 5,2015**
 
