@@ -1,10 +1,25 @@
+**March 18,2015**
+
+-Final day of work, working together at Nymble. 
+
+-Matthew has made the bar plot of chromosomes to represent the background distribution.
+
+-![](https://raw.githubusercontent.com/MatthewThe/cyto-rna/master/results/150318_DAVID_chromosome_stats/chromosome_plot.png)
+
+-Matilda is working on the layout of the poster.
+
+ 
 **March 17,2015**
 
 -We had a meeting at Albanova this afternoon to discuss about the results Matthew has found together.
 
--I have presented the two poster template I had made over the weekend 
+-I have presented the two poster template I had made over the weekend.
 
--![](/home/ultimatum/Documents/ProjectBB2490/Venn Diagram Pictures/high in total V2.jpg)
+-We have finally decided upon the poster layout and design.
+
+-I will make a Venn diagram of the DE and non-DE genes.
+
+-Matthew will make a flowchart of the data processing.
 
 **March 14,2015**
 
