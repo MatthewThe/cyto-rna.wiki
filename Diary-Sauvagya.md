@@ -1,3 +1,10 @@
+**March 19,2015**
+
+-We got the poster printed from the facility at Albanova this morning.
+
+-Looking forward for tomorrow´s poster presentation session. 
+
+
 **March 18,2015**
 
 -Final day of work, working together at Nymble. 
