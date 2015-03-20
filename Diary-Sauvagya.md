@@ -1,6 +1,13 @@
+**March 11,2015**
+
+-cell line	1% FDR	5% FDR	10% FDR
+A431	226	425	586
+U251	398	641	837
+U2OS	98	176	246
+
 **March 10,2015**
 
--
+-DESeq documentation we derived that a negative value in the log2foldChange means that it is higher expressed in total RNA and a positive value indicates that it is higher expressed in the cytoplasm.
 
 **March 9,2015**
 
