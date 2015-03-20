@@ -1,3 +1,40 @@
+**March 14,2015**
+
+-The new results seem to be significantly promising which increases our gene count by 2000-5000 per cell line. 
+
+-Summary DE genes, higher in total at FDR 1%:
+
+* A431: 2778
+* U251: 2040
+* U2OS: 1260
+* Intersection of A431 and U251 : 1642 (union: 3176)
+* Intersection of A431 and U2OS : 910 (union: 3128)
+* Intersection of U251 and U2OS : 892 (union: 2408)
+* Intersection of all gene sets: 783 (union: 3417)
+
+-Summary DE genes, higher in cyto at FDR 1%:
+* A431: 2384
+* U251: 1994
+* U2OS: 747
+* Intersection of all gene sets: 349 (union: 3189)
+* Intersection of A431 and U251 : 1352 (union: 3026)
+* Intersection of A431 and U2OS : 420 (union: 2711)
+* Intersection of U251 and U2OS : 513 (union: 2228)
+
+
+**March 13,2015**
+
+-We had a meeting over hangout this evening.
+
+-It seems Matilda has to run both the HTSeq and DESeq for the three cell lines with the -s no flag we get some significant number of deferentially expressed genes.
+
+-Matthew is going to look for some more tools for gene interpretation. 
+
+-I will start making the initial layouts for the poster.
+
+-We are going to send an e-mail to Benjamin and Olof to ask whether approaching the project in a right way and ask for some suggestion about how to wrap up the results.
+
+
 **March 11,2015**
 
 -Looking at the results of the DESeq categorized according to the different FDR levels.
@@ -30,6 +67,9 @@
 * Intersection of A431 and U251 : 96 (union: 273)
 * Intersection of A431 and U2OS : 24 (union: 175)
 * Intersection of U251 and U2OS : 42 (union: 254)
+
+
+-The number of gene counts is not impressive at all, there are quite a few in count.
 
 
 **March 10,2015**
