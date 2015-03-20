@@ -13,6 +13,11 @@
 
 -Finally finished making the Venn Diagrams. The hig in cyto looks like this:
 ![](https://cloud.githubusercontent.com/assets/11082540/6745648/8211b006-ceba-11e4-9387-72f55bb832d1.jpg)
+
+
+-We are using the functional annotation clustering results and group the clusters by themselves into 4 categories. We can produce bar plots with the enrichment scores on the y-axis.
+
+-The Rose Plot seems to be a very appealing to handle the issue of representing a large number of plots to sum them up into one graph.![](https://raw.githubusercontent.com/MatthewThe/cyto-rna/master/results/150318_DAVID_chromosome_stats/chromosome_plot_circle.png) 
  
 **March 17,2015**
 
