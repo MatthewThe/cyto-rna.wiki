@@ -7,6 +7,12 @@
 
 -Matilda is working on the layout of the poster.
 
+-I am working on the Venn Diagram, though it seems to be quite hard to come up with a color plan which matches the poster layout.
+
+-To make the total vs. cytoplasm, I am writing a python script to calculate the number of deferentially expressed genes to run on the new HTSeq results.
+
+-Finally finished making the Venn Diagrams. The hig in cyto looks like this:
+![](https://cloud.githubusercontent.com/assets/11082540/6745648/8211b006-ceba-11e4-9387-72f55bb832d1.jpg)
  
 **March 17,2015**
 
