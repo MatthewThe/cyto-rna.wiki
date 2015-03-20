@@ -14,6 +14,14 @@
 -Finally finished making the Venn Diagrams. The hig in cyto looks like this:
 ![](https://cloud.githubusercontent.com/assets/11082540/6745648/8211b006-ceba-11e4-9387-72f55bb832d1.jpg)
 
+-Some chromosomes contain more DE genes than others as can be seen in the figure above.
+
+-We chose four categories to focus based on the DAVID analysis results: Cell cycle, Proteins, Organelles and DNA/RNA binding and processing.
+![](https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/Cell_cycle_plot_double.png)
+![](https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/Proteins_plot_double.png)
+![](https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/Organelles_plot_double.png)
+![](https://github.com/MatthewThe/cyto-rna/raw/master/results/150318_DAVID_chromosome_stats/DNA_RNA_binding_plot_double.png)
+
 
 -We are using the functional annotation clustering results and group the clusters by themselves into 4 categories. We can produce bar plots with the enrichment scores on the y-axis.
 
