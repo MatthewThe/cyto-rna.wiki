@@ -1,3 +1,34 @@
+**March 10,2015**
+
+-
+
+**March 9,2015**
+
+-Today we had the poster presentation seminar. Lars made it clear to us what they expect from us on our respective posters.
+
+-We got a fairly good idea about the grading and the format of the exam. 
+
+-Had a short group meeting with Matthew and Matilda after the seminar. We have decided upon to create three different file sets with 1%, 5% and 10% FDR cutoff to see the difference in gene counts.
+
+-http://geneontology.org/ seems to be a good resource for collecting information about genes. 
+ 
+
+
+**March 8,2015**
+
+-It seems like Matilda is having a hard time to run DESeq on Uppmax to examine the differential expressions in the tissues(R/Bioconductor).
+
+-The DESeq results are uploaded on the /proj/g2015009/nobackup/cyto-rna/data/STAR/ on Uppmax.
+
+
+
+**March 7,2015**
+
+-Matilda managed to finished the HTSeq for all the cell lines today. The result files are up on /proj/g2015009/nobackup/cyto-rna/data/STAR/ on uppmax. 
+
+-Going through the HTSeq results while awaiting for Matilda to complete the DESeq.
+
+
 **March 6,2015**
 
 -Matilda is trying to finish the work with the HTSeq, but it seems that she is facing some problem accessing UPPMAX, hopefully it will be sorted out soon.
