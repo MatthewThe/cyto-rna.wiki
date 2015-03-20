@@ -1,4 +1,14 @@
+**March 17,2015**
+
+-We had a meeting at Albanova this afternoon to discuss about the results Matthew has found together.
+
+-I have presented the two poster template I had made over the weekend ![](/home/ultimatum/Documents/ProjectBB2490/Venn Diagram Pictures/high in total V2.jpg)
+
 **March 14,2015**
+
+-DAVID might be another good candidate to analyze lists of genes. Contrary to PantherDB, DAVID also presents some p-values (how are these calculated?) which hopefully automatically takes into account the occurance frequency of common GO terms.
+
+-Matthew has taken up the responsibility to do the analysis DAVID analysis.
 
 -The new results seem to be significantly promising which increases our gene count by 2000-5000 per cell line. 
 
