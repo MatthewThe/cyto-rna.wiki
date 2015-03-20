@@ -2,7 +2,9 @@
 
 -We had a meeting at Albanova this afternoon to discuss about the results Matthew has found together.
 
--I have presented the two poster template I had made over the weekend ![](/home/ultimatum/Documents/ProjectBB2490/Venn Diagram Pictures/high in total V2.jpg)
+-I have presented the two poster template I had made over the weekend 
+
+-![](/home/ultimatum/Documents/ProjectBB2490/Venn Diagram Pictures/high in total V2.jpg)
 
 **March 14,2015**
 
