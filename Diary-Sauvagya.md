@@ -3,8 +3,7 @@
 -Final day of work, working together at Nymble. 
 
 -Matthew has made the bar plot of chromosomes to represent the background distribution.
-
--![](https://raw.githubusercontent.com/MatthewThe/cyto-rna/master/results/150318_DAVID_chromosome_stats/chromosome_plot.png)
+![](https://raw.githubusercontent.com/MatthewThe/cyto-rna/master/results/150318_DAVID_chromosome_stats/chromosome_plot.png)
 
 -Matilda is working on the layout of the poster.
 
