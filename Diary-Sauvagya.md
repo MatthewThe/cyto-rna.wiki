@@ -1,9 +1,36 @@
 **March 11,2015**
 
--cell line	1% FDR	5% FDR	10% FDR
-A431	226	425	586
-U251	398	641	837
-U2OS	98	176	246
+-Looking at the results of the DESeq categorized according to the different FDR levels.
+
+-Initially the results seems convincing.
+
+-Waiting for Matthew to do some further analysis on the data to plot some graphs to find any expressional pattern.
+
+-Going through the _Akan et al. 2012_ paper meanwhile to gather up some detailed description about the cell lines we are dealing with.
+
+-Matthew has plotted some graphs based on the DESeq results, my initial impression of them is nothing striking, attributes seem to be random and scattered, not directing towards any specific pattern.
+
+-Summary of intersections:
+
+* Intersection of all gene sets: 34 (union: 504)
+* Intersection of A431 and U251 : 147 (union: 477)
+* Intersection of A431 and U2OS : 36 (union: 282)
+* Intersection of U251 and U2OS : 63 (union: 427)
+
+-Summary of intersections and unions if only genes higher DE expressed in cytoplasm are considered:
+
+* Intersection of all gene sets: 11 (union: 212)
+* Intersection of A431 and U251 : 50 (union: 205)
+* Intersection of A431 and U2OS : 12 (union: 107)
+* Intersection of U251 and U2OS : 21 (union: 173)
+
+-Higher DE expressed in total-RNA:
+
+* Intersection of all gene sets: 23 (union: 293)
+* Intersection of A431 and U251 : 96 (union: 273)
+* Intersection of A431 and U2OS : 24 (union: 175)
+* Intersection of U251 and U2OS : 42 (union: 254)
+
 
 **March 10,2015**
 
