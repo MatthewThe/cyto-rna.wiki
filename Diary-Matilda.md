@@ -1,3 +1,33 @@
+**23 March**
+
+Here follows a summary of our results/conclusions (all data given at an FDR level of 1%):
+
+* It could be seen that genes with a higher differential expression in the cytoplasm were enriched in chromosomes 11, 16, 17, 19 and 22. Genes with a higher differential expression in total were enriched on chromosomes 2, 3, 4, 5 and 12.
+
+When retrieving the results from DAVID we filtered the results (0.001) and clustered the remaining genes. Around 60 clusters were retrieved containing genes linked to different functional groups. We chose to generate plots illustrating the enrichment score of the clusters that were present in at least two of the cell lines. With these results we generated 4 different plots found on the poster or previously in this diary. 
+
+* _DNA/RNA binding and processing_: Genes related to DNA repair and DNA binding were higher expressed in total RNA due to being localized in the nucleus. Protein assembly genes, such as WD40 repeats are higher expressed in the cytoplasm. This correlates well with our previous knowledge of the location in which these processes takes place. A higher expression of Zinc fingers in the cytoplasm was, however, surprising since proteins containing zinc fingers generally are DNA binding.
+
+* _Organelles_: Respiration takes place in the cytoplasm, and the related genes fond were higher expressed in the cytoplasm. Other RNAs associated with ER, cytoskeleton was higher expressed in total RNA, which might indicate that regulation of these genes occur in the nucleus. 
+
+* _Proteins_: RNAs associated with metabolic and cell signaling processes and protein regulating genes are higher expressed in total RNA. Helicases are also higher expressed in total RNA. Ambiguous results were obtained for GTPase and kinase between the total and cytoplasmic RNA. Further investigation is needed in order to be able to draw conclusions regarding that.
+
+* _Cell cycle:_ RNAs associated with chromosomes and regulation of the cell cycle were all higher expressed in total RNA indicating localization in the nucleus. 
+
+This project didn't give any ground breaking results, but we can conclude that:
+
+* There is a difference in gene expression in cytoplasm and total RNA on different chromosomes. This could be interesting to look further into in order to understand the positioning of the genes in the genome.
+
+* We could observe a difference in which genes that were expressed in the cytoplasm than in total RNA.
+
+* From what we could tell, RNAs linked to know functions/reactions are generally expressed in their theoretical location with a few exceptions. This should mean we did something right (:
+
+In the future it could be interesting to look further into what types of RNAs are located were in the genome, and to look at differential expression of other types of RNA than mRNA, such as miRNA. It can also be of interest to further investigate the characteristics of the differentially expressed RNAs found. We only made a rough illustration of what we found, it could use some more digging into. It could also be interesting to compare the differential expression between cell lines, but that would require a few more data sets. 
+
+This concludes this project. It was fun to get to work with actual data and to look into what tools to use when. I feel like I have learnt a lot, but I wish we had more time to look further into the results. There is plenty more to do, there just wasn't enough time!
+
+So long and thanks for all the fish!
+
 **19 March**
 
 ### Comparison of total and cytoplasmic RNA expression in three human cell lines
