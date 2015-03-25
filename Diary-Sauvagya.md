@@ -1,3 +1,8 @@
+"The more the merrier in high-throughput biology"
+
+As instructed at the end of the evaluation form, here goes the quotation. 
+
+
 **March 19,2015**
 
 -We got the poster printed from the facility at Albanova this morning.
